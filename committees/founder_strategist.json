@@ -1,0 +1,12 @@
+{
+  "role": "founder_strategist",
+  "cli": "codex",
+  "raw_len": 10252,
+  "first_1k": "## SEED A\n\n- SEED_ID: A\n- VERDICT: GREEN\n- JUSTIFICATION: Durable artifact potential is high if framed as \u201cagent edit-test loop cache for arbitrary shell commands with observed provenance,\u201d not as another build cache. The compounding asset is a reusable tracer + invalidation engine that coding-agent systems can embed across repos and CI.\n- KILL_RISK: Bazel remote cache/Skyframe 2015; BuildXL file-access tracking 2018; Nix 2003.\n- SUBCLAIM_THAT_SURVIVES: eBPF/syscall-observed provenance can safely reuse a meaningful fraction of repeated agent shell commands that existing declared-dependency build caches miss.\n\n## SEED B\n\n- SEED_ID: B\n- VERDICT: YELLOW\n- JUSTIFICATION: Strong artifact shape, but it risks collapsing into \u201cgeneric command memoization with provenance,\u201d which has deep prior art. It survives if scoped to LLM-agent tool calls: partial reuse, unsafe-output detection, and policy around network/file/env dependencies.\n- KILL_RISK: ReproZip 2016; CDE 2011; noWorkflow 2017; Bazel/Ni",
+  "verdict_counts": {
+    "GREEN": 5,
+    "YELLOW": 5,
+    "RED": 0,
+    "DOWNGRADE": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "idea": "A_agent_aware_ci_cache",
+  "query": "agent cache coding infrastructure observability",
+  "sources": {
+    "s2": [],
+    "openalex": [],
+    "arxiv": [],
+    "github": []
+  }
+}

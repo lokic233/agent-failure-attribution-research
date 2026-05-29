@@ -1,0 +1,12 @@
+{
+  "role": "paper_strategist",
+  "cli": "claude",
+  "raw_len": 18655,
+  "first_1k": "## SEED A: Agent-Aware CI Cache\n\n**VERDICT: YELLOW**\n\nThe mechanism \u2014 eBPF syscall tracing to derive content-addressed cache keys for arbitrary agent-issued commands \u2014 is concrete and measurable. However, BuildFS (FAST'23) already uses eBPF to capture file-level provenance for reproducible builds, and the gap between \"build commands\" and \"arbitrary agent commands\" needs careful articulation. The paper lives or dies on proving that dynamically-generated commands (unknown grammar, partial-state dependencies) have structural properties existing build-cache systems cannot handle.\n\n**KILL_RISK:**\n1. BuildFS (FAST 2023) \u2014 eBPF-based file provenance for build caching; mechanism overlap is high\n2. Bazel/Buck2 remote execution \u2014 hermetic content-addressed caching; \"arbitrary command\" angle must clearly exceed what these handle\n\n**SUBCLAIM_THAT_SURVIVES:** eBPF-derived provenance fingerprints for dynamically-generated shell commands enable sound invalidation even when the command grammar is unkn",
+  "verdict_counts": {
+    "GREEN": 2,
+    "YELLOW": 6,
+    "RED": 2,
+    "DOWNGRADE": 1
+  }
+}

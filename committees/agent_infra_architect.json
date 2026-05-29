@@ -1,0 +1,12 @@
+{
+  "role": "agent_infra_architect",
+  "cli": "metacode",
+  "raw_len": 20270,
+  "first_1k": "4 skills discovered\n## SEED A\n- SEED_ID: A\n- VERDICT: YELLOW\n- JUSTIFICATION: eBPF/syscall provenance for arbitrary commands is established by BuildFS and ReproZip; agent edit-test loops narrow the problem but still overlap Bazel-style hermetic caching. Strict invalidation for non-declared inputs, network, and env is hard; value hinges on low overhead and precise capture of agent-initiated effects. A 72h P0 can measure cache hit rate and invalidation correctness on real coding-agent traces. Without a crisp invalidation mechanism beyond prior build provenance, ASPLOS/SOSP durability is weak.\n- KILL_RISK: BuildFS (OOPSLA 2020), ReproZip (OSDI 2014), Bazel remote cache (2015).\n- SUBCLAIM_THAT_SURVIVES: Low-overhead syscall provenance that distinguishes agent-initiated file mutations from background noise for targeted invalidation.\n\n## SEED B\n- SEED_ID: B\n- VERDICT: RED\n- JUSTIFICATION: Provenance-guided tool-result reuse with filesystem replay is sandbox snapshot/rollback in disguise. The",
+  "verdict_counts": {
+    "GREEN": 2,
+    "YELLOW": 10,
+    "RED": 6,
+    "DOWNGRADE": 4
+  }
+}

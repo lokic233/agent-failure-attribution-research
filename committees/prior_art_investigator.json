@@ -1,0 +1,12 @@
+{
+  "role": "prior_art_investigator",
+  "cli": "claude",
+  "raw_len": 23597,
+  "first_1k": "Now I have enough grounded references. Let me synthesize the full review.\n\n---\n\n## SEED A: Agent-Aware CI Cache\n\n**VERDICT: YELLOW**\n\nThe core idea \u2014 syscall/eBPF-traced provenance for arbitrary command caching in coding agent loops \u2014 is sound but sits on well-trodden ground. Content-addressable build caches (Bazel remote cache, 2015+; Buck, 2013+) already do dependency-aware caching for build commands. `fabricate` (2009) pioneered auto-dependency-detection via strace/syscall tracing for arbitrary commands. CamFlow (Pasquier et al., USENIX Security 2017) provides whole-system provenance via LSM hooks. The novel delta is narrower than it appears: \"agents issue arbitrary shell commands, not just build targets\" + \"invalidation must span file, env, and network state.\" That delta is real but thin.\n\n**KILL_RISK:**\n1. **fabricate** (2009) \u2014 syscall-traced command caching with auto-dependency detection; exact mechanism overlap on the \"trace and cache arbitrary commands\" claim.\n2. **Bazel/Buck ",
+  "verdict_counts": {
+    "GREEN": 2,
+    "YELLOW": 8,
+    "RED": 1,
+    "DOWNGRADE": 0
+  }
+}

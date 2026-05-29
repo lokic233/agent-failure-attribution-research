@@ -1,0 +1,12 @@
+{
+  "role": "implementer",
+  "cli": "claude",
+  "raw_len": 19496,
+  "first_1k": "## SEED A: Agent-Aware CI Cache\n\n**VERDICT: GREEN**\n\nThe core mechanism\u2014dynamic syscall/eBPF provenance for arbitrary (non-build-system) command caching\u2014is sound and differentiable. Coding agents run edit-test loops with high repetition over commands that build systems don't model (linters, arbitrary scripts, API calls). The key novelty is that inputs include LLM-generated mutations, making invalidation non-trivial compared to static build graphs. A 72h prototype with `strace`/`ptrace` (not full eBPF) on a SWE-bench agent is feasible and would produce a measurable cache-hit signal.\n\n**KILL_RISK:** BuildFS (USENIX ATC 2023-era, eBPF-based build caching) is the closest threat\u2014need clear differentiation via non-build commands and non-deterministic LLM inputs. Also `fabricate`/`riker` (ptrace-based auto-dependency build tools, 2012-2020).\n\n**SUBCLAIM_THAT_SURVIVES:** Even if the full cache system dies, the empirical characterization of \"how much compute do coding agents waste re-executing ",
+  "verdict_counts": {
+    "GREEN": 3,
+    "YELLOW": 6,
+    "RED": 1,
+    "DOWNGRADE": 1
+  }
+}

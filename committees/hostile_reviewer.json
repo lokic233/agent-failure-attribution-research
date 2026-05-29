@@ -1,0 +1,12 @@
+{
+  "role": "hostile_reviewer",
+  "cli": "codex",
+  "raw_len": 12240,
+  "first_1k": "## SEED A\n\n- **SEED_ID:** A. Agent-Aware CI Cache\n- **VERDICT:** RED\n- **Justification:** Arbitrary command caching via dynamic syscall/eBPF provenance is dangerously close to build-system dependency tracking with an agent label. Bazel remote caching, Buck/Buck2, Nix, Shake, BuildXL-style file access tracking, and ReproZip already cover most of the mechanism: observe inputs, hash dependencies, invalidate on change. \u201cCoding agent\u201d only changes workload frequency unless you prove agent trajectories create a new invalidation structure.\n- **KILL_RISK:** Bazel remote cache / Skyframe, 2015; Nix, Dolstra et al. 2004; ReproZip, Chirigati et al. 2016; Microsoft BuildXL file-access sandboxing, public repo/docs.\n- **SUBCLAIM_THAT_SURVIVES:** Agent edit-test loops have unusually repetitive, low-entropy command sequences where syscall-level dynamic provenance can outperform conservative CI cache keys.\n\n## SEED B\n\n- **SEED_ID:** B. ReplayFS / ToolCacheOS\n- **VERDICT:** RED\n- **Justification:** \u201cSaf",
+  "verdict_counts": {
+    "GREEN": 0,
+    "YELLOW": 0,
+    "RED": 0,
+    "DOWNGRADE": 0
+  }
+}

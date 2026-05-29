@@ -1,0 +1,705 @@
+{
+  "idea": "I",
+  "query": "agent attribution causal conflict failure",
+  "sources": {
+    "s2": [
+      {
+        "paperId": "342e1b019ea0b24f003fa5c3093b46c0fa8f7f0c",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2509-10401",
+          "ArXiv": "2509.10401",
+          "DOI": "10.48550/arXiv.2509.10401",
+          "CorpusId": 281310216
+        },
+        "url": "https://www.semanticscholar.org/paper/342e1b019ea0b24f003fa5c3093b46c0fa8f7f0c",
+        "title": "Abduct, Act, Predict: Scaffolding Causal Inference for Automated Failure Attribution in Multi-Agent Systems",
+        "venue": "arXiv.org",
+        "year": 2025,
+        "referenceCount": 43,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.10401, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2374151017",
+            "name": "Alva West"
+          },
+          {
+            "authorId": "2374151012",
+            "name": "Yixuan Weng"
+          },
+          {
+            "authorId": "2316827669",
+            "name": "Minjun Zhu"
+          },
+          {
+            "authorId": "2364802150",
+            "name": "Zhen Lin"
+          },
+          {
+            "authorId": "2390204466",
+            "name": "Zhiyuan Ning"
+          },
+          {
+            "authorId": "2374438885",
+            "name": "Yue Zhang"
+          }
+        ],
+        "abstract": "Failure attribution in multi-agent systems -- pinpointing the exact step where a decisive error occurs -- is a critical yet unsolved challenge. Current methods treat this as a pattern recognition task over long conversation logs, leading to critically low step-level accuracy (below 17\\%), which renders them impractical for debugging complex systems. Their core weakness is a fundamental inability to perform robust counterfactual reasoning: to determine if correcting a single action would have actually averted the task failure. To bridge this \\emph{counterfactual inference gap}, we introduce Abduct-Act-Predict (A2P) Scaffolding, a novel agent framework that transforms failure attribution from pattern recognition into a structured causal inference task. A2P explicitly guides a large language model through a formal three-step reasoning process within a single inference pass: (1) Abduction, to infer the hidden root causes behind an agent's actions; (2) Action, to define a minimal corrective intervention; and (3) Prediction, to simulate the subsequent trajectory and verify if the intervention resolves the failure. This structured approach leverages the holistic context of the entire conversation while imposing a rigorous causal logic on the model's analysis. Our extensive experiments on the Who\\&When benchmark demonstrate its efficacy. On the Algorithm-Generated dataset, A2P achieves 47.46\\% step-level accuracy, a 2.85$\\times$ improvement over the 16.67\\% of the baseline. On the more complex Hand-Crafted dataset, it achieves 29.31\\% step accuracy, a 2.43$\\times$ improvement over the baseline's 12.07\\%. By reframing the problem through a causal lens, A2P Scaffolding provides a robust, verifiable, and significantly more accurate solution for automated failure attribution. Ours code are released at https://github.com/ResearAI/A2P."
+      },
+      {
+        "paperId": "15c4a3c2171f3b91cb07d22e564cb15a13095630",
+        "externalIds": {
+          "ArXiv": "2509.08682",
+          "DBLP": "journals/corr/abs-2509-08682",
+          "DOI": "10.48550/arXiv.2509.08682",
+          "CorpusId": 281244267
+        },
+        "url": "https://www.semanticscholar.org/paper/15c4a3c2171f3b91cb07d22e564cb15a13095630",
+        "title": "Automatic Failure Attribution and Critical Step Prediction Method for Multi-Agent Systems Based on Causal Inference",
+        "venue": "arXiv.org",
+        "year": 2025,
+        "referenceCount": 38,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.08682, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2380452689",
+            "name": "Guoqing Ma"
+          },
+          {
+            "authorId": "2355348492",
+            "name": "Jia Zhu"
+          },
+          {
+            "authorId": "2283536492",
+            "name": "Hanghui Guo"
+          },
+          {
+            "authorId": "2225352858",
+            "name": "Weijie Shi"
+          },
+          {
+            "authorId": "2373405820",
+            "name": "Jiawei Shen"
+          },
+          {
+            "authorId": "2379969792",
+            "name": "Jingjiang Liu"
+          },
+          {
+            "authorId": "2380259453",
+            "name": "Yidan Liang"
+          }
+        ],
+        "abstract": "Multi-agent systems (MAS) are critical for automating complex tasks, yet their practical deployment is severely hampered by the challenge of failure attribution. Current diagnostic tools, which rely on statistical correlations, are fundamentally inadequate; on challenging benchmarks like Who\\&When, state-of-the-art methods achieve less than 15\\% accuracy in locating the root-cause step of a failure. To address this critical gap, we introduce the first failure attribution framework for MAS grounded in multi-granularity causal inference. Our approach makes two key technical contributions: (1) a performance causal inversion principle, which correctly models performance dependencies by reversing the data flow in execution logs, combined with Shapley values to accurately assign agent-level blame; (2) a novel causal discovery algorithm, CDC-MAS, that robustly identifies critical failure steps by tackling the non-stationary nature of MAS interaction data. The framework's attribution results directly fuel an automated optimization loop, generating targeted suggestions whose efficacy is validated via counterfactual simulations. Evaluations on the Who\\&When and TRAIL benchmarks demonstrate a significant leap in performance. Our method achieves up to 36.2\\% step-level accuracy. Crucially, the generated optimizations boost overall task success rates by an average of 22.4\\%. This work provides a principled and effective solution for debugging complex agent interactions, paving the way for more reliable and interpretable multi-agent systems."
+      },
+      {
+        "paperId": "15e2aeb8966d588887dc6552cfede222ce74ba36",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2602-23701",
+          "ArXiv": "2602.23701",
+          "DOI": "10.48550/arXiv.2602.23701",
+          "CorpusId": 286170884
+        },
+        "url": "https://www.semanticscholar.org/paper/15e2aeb8966d588887dc6552cfede222ce74ba36",
+        "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+        "venue": "arXiv.org",
+        "year": 2026,
+        "referenceCount": 34,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.23701, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115626511",
+            "name": "Yawen Wang"
+          },
+          {
+            "authorId": "2348409391",
+            "name": "Wenjie Wu"
+          },
+          {
+            "authorId": "2236600132",
+            "name": "Junjie Wang"
+          },
+          {
+            "authorId": "2145464944",
+            "name": "Qing Wang"
+          }
+        ],
+        "abstract": "LLM-powered Multi-Agent Systems (MAS) have demonstrated remarkable capabilities in complex domains but suffer from inherent fragility and opaque failure mechanisms. Existing failure attribution methods, whether relying on direct prompting, costly replays, or supervised fine-tuning, typically treat execution logs as flat sequences. This linear perspective fails to disentangle the intricate causal links inherent to MAS, leading to weak observability and ambiguous responsibility boundaries. To address these challenges, we propose CHIEF, a novel framework that transforms chaotic trajectories into a structured hierarchical causal graph. It then employs hierarchical oracle-guided backtracking to efficiently prune the search space via sybthesized virtual oracles. Finally, it implements counterfactual attribution via a progressive causal screening strategy to rigorously distinguish true root causes from propagated symptoms. Experiments on Who&When benchmark show that CHIEF outperforms eight strong and state-of-the-art baselines on both agent- and step-level accuracy. Ablation studies further confirm the critical role of each proposed module."
+      },
+      {
+        "paperId": "8b8c0269647543552dff3e95dcc9ecd8d64f09d3",
+        "externalIds": {
+          "ArXiv": "2605.25338",
+          "CorpusId": 288671092
+        },
+        "url": "https://www.semanticscholar.org/paper/8b8c0269647543552dff3e95dcc9ecd8d64f09d3",
+        "title": "CausalFlow: Causal Attribution and Counterfactual Repair for LLM Agent Failures",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 41,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.25338, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149074953",
+            "name": "Akash Bonagiri"
+          },
+          {
+            "authorId": "2432906145",
+            "name": "Devang Borkar"
+          },
+          {
+            "authorId": "2432906385",
+            "name": "Gerard Janno Anderias"
+          },
+          {
+            "authorId": "2951001",
+            "name": "S. Rafatirad"
+          },
+          {
+            "authorId": "1747542",
+            "name": "H. Homayoun"
+          }
+        ],
+        "abstract": "Large language model (LLM) agents frequently fail on multi-step tasks involving reasoning, tool use, and environment interaction. While such failures are typically logged or retried heuristically, they contain structured signals about where execution broke down. We introduce CausalFlow, an interventional framework that converts failed agent traces into minimal counterfactual repairs and reusable supervision. CausalFlow models execution traces as sequential chains of dependent steps and computes Causal Responsibility Scores(CRS) via step-level counterfactual intervention to identify failure-inducing steps. For these steps, we generate minimally edited repairs that flip the final outcome to success, producing validated contrastive pairs of the form (wrong step, corrected step). CausalFlow supports two complementary uses: targeted test-time repair that recovers from failures with minimal behavioral drift, and training-time supervision suitable for offline preference optimization or reward modeling. Across four benchmarks spanning mathematical reasoning, code generation, question answering, and medical browsing, CausalFlow converts failed executions into validated minimal repairs with high minimality and causal-consensus scores, and demonstrates that causal attribution is necessary for reliable improvement across diverse agent tasks, outperforming heuristic refinement in complex retrieval settings while producing more localized repairs throughout. These results demonstrate that interventional analysis over structured execution traces provides a principled and scalable mechanism for transforming agent failures into reliability gains and learning-ready supervision."
+      },
+      {
+        "paperId": "d21d7c4ad376376a642b8de193efb032b72fc9ab",
+        "externalIds": {
+          "ArXiv": "2605.14892",
+          "CorpusId": 288255170
+        },
+        "url": "https://www.semanticscholar.org/paper/d21d7c4ad376376a642b8de193efb032b72fc9ab",
+        "title": "Beyond Individual Intelligence: Surveying Collaboration, Failure Attribution, and Self-Evolution in LLM-based Multi-Agent Systems",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.14892, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2350352617",
+            "name": "Shihao Qi"
+          },
+          {
+            "authorId": "2319184164",
+            "name": "Jie Ma"
+          },
+          {
+            "authorId": "2362631731",
+            "name": "Rui Xing"
+          },
+          {
+            "authorId": "2389984204",
+            "name": "Wei Guo"
+          },
+          {
+            "authorId": "2346153992",
+            "name": "Xiao Huang"
+          },
+          {
+            "authorId": "2319941137",
+            "name": "Zhitao Gao"
+          },
+          {
+            "authorId": "2153627138",
+            "name": "Jian Deng"
+          },
+          {
+            "authorId": "2319504019",
+            "name": "Jun Liu"
+          },
+          {
+            "authorId": "2375735873",
+            "name": "Lingling Zhang"
+          },
+          {
+            "authorId": "1888753",
+            "name": "Bifan Wei"
+          },
+          {
+            "authorId": "2243383145",
+            "name": "Bo Kyum Yang"
+          },
+          {
+            "authorId": "2269757371",
+            "name": "Pinghui Wang"
+          },
+          {
+            "authorId": "2328364064",
+            "name": "Jianwen Sun"
+          },
+          {
+            "authorId": "2269513697",
+            "name": "Jing Tao"
+          },
+          {
+            "authorId": "2348486157",
+            "name": "Yaqiang Wu"
+          },
+          {
+            "authorId": "2303613625",
+            "name": "Hui Liu"
+          },
+          {
+            "authorId": "2276751496",
+            "name": "Yuao Yao"
+          },
+          {
+            "authorId": "2353560912",
+            "name": "Tongliang Liu"
+          }
+        ],
+        "abstract": "LLM-based autonomous agents have demonstrated strong capabilities in reasoning, planning, and tool use, yet remain limited when tasks require sustained coordination across roles, tools, and environments. Multi-agent systems address this through structured collaboration among specialized agents, but tighter coordination also amplifies a less explored risk: errors can propagate across agents and interaction rounds, producing failures that are difficult to diagnose and rarely translate into structural self-improvement. Existing surveys cover individual agent capabilities, multi-agent collaboration, or agent self-evolution separately, leaving the causal dependencies among them unexamined. This survey provides a unified review organized around four causally linked stages, which we term the LIFE progression: Lay the capability foundation, Integrate agents through collaboration, Find faults through attribution, and Evolve through autonomous self-improvement. For each stage, we provide systematic taxonomies and formally characterize the dependencies between adjacent stages, revealing how each stage both depends on and constrains the next. Beyond synthesizing existing work, we identify open challenges at stage boundaries and propose a cross-stage research agenda for closed-loop multi-agent systems capable of continuously diagnosing failures, reorganizing structures, and refining agent behaviors, extending current coordination frameworks toward more self-organizing forms of collective intelligence. By bridging these previously fragmented research threads, this survey aims to offer both a systematic reference and a conceptual roadmap toward autonomous, self-improving multi-agent intelligence."
+      },
+      {
+        "paperId": "dd7c0938f68765869f0e61ee363e7ed36a873eba",
+        "externalIds": {
+          "ArXiv": "2605.19240",
+          "CorpusId": 288655820
+        },
+        "url": "https://www.semanticscholar.org/paper/dd7c0938f68765869f0e61ee363e7ed36a873eba",
+        "title": "CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 45,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.19240, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321404950",
+            "name": "K. Venkatesh"
+          },
+          {
+            "authorId": "2309244720",
+            "name": "Jafar Isbarov"
+          },
+          {
+            "authorId": "37242505",
+            "name": "S. Amin"
+          },
+          {
+            "authorId": "2243292428",
+            "name": "Murat Kantarcioglu"
+          },
+          {
+            "authorId": "2256427436",
+            "name": "Jiaming Cui"
+          }
+        ],
+        "abstract": "Cascade attacks in LLM multi-agent systems (MAS) arise when adversarial influence propagates across agents and leads to escalated system-level failures through complex agent interactions. Detecting such cascades is challenging, as their signals are distributed, tightly coupled across interaction channels, and often appear plausibly benign locally but may unfold quickly either within a single turn or gradually across multiple turns. Existing defenses, being largely local and text-centric, fail to capture such cross-channel, temporally coordinated dynamics of cascade propagation. Therefore, we propose CASPIAN, the first framework that provides a unified, cross-channel causal analysis of cascade behavior in LLM-MAS through online monitoring of dynamic influence propagation across agents. CASPIAN models multi-agent interactions using a unified, dynamic causal influence matrix across channels, estimated efficiently via a late-interaction conditional transfer entropy (LI-CTE) formulation, thereby enabling the detection of cascade onset from emergent system-level structure rather than isolated anomalies. It further performs online causal attribution, identifying the origin, bridge, and amplifier agents driving the cascade and reconstructing its principal propagation pathways, capabilities not supported by existing methods. Across diverse multi-agent frameworks and benchmarks, CASPIAN consistently outperforms semantic guardrails, LLM-based judges, and graph-based anomaly detectors in both detection accuracy and early cascade identification while operating with sub-1% relative overhead latency. These results demonstrate that unified cross-channel causal modeling is essential for reliably detecting and understanding cascade failures in LLM multi-agent systems."
+      },
+      {
+        "paperId": "193d800cbd79a2695e6b43c65a8508accf5c8f67",
+        "externalIds": {
+          "ArXiv": "2602.08104",
+          "DBLP": "journals/corr/abs-2602-08104",
+          "DOI": "10.65109/GWFE6009",
+          "CorpusId": 285451687
+        },
+        "url": "https://www.semanticscholar.org/paper/193d800cbd79a2695e6b43c65a8508accf5c8f67",
+        "title": "Interpretable Failure Analysis in Multi-Agent Reinforcement Learning Systems",
+        "venue": "Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems",
+        "year": 2026,
+        "referenceCount": 24,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.08104, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2159001396",
+            "name": "R. Shefin"
+          },
+          {
+            "authorId": "2365360933",
+            "name": "Debashis Gupta"
+          },
+          {
+            "authorId": "2337848611",
+            "name": "Thai Le"
+          },
+          {
+            "authorId": "2244308882",
+            "name": "Sarra M. Alqahtani"
+          }
+        ],
+        "abstract": "Multi-Agent Reinforcement Learning (MARL) is increasingly deployed in safety-critical domains, yet methods for interpretable failure detection and attribution remain underdeveloped. We introduce a two-stage gradient-based framework that provides interpretable diagnostics for three critical failure analysis tasks: (1) detecting the true initial failure source (Patient-0); (2) validating why non-attacked agents may be flagged first due to domino effects; and (3) tracing how failures propagate through learned coordination pathways. Stage 1 performs interpretable per-agent failure detection via Taylor-remainder analysis of policy-gradient costs, declaring an initial Patient-0 candidate at the first threshold crossing. Stage 2 provides validation through geometric analysis of critic derivatives-first-order sensitivity and directional second-order curvature aggregated over causal windows to construct interpretable contagion graphs. This approach explains\"downstream-first\"detection anomalies by revealing pathways that amplify upstream deviations. Evaluated across 500 episodes in Simple Spread (3 and 5 agents) and 100 episodes in StarCraft II using MADDPG and HATRPO, our method achieves 88.2-99.4% Patient-0 detection accuracy while providing interpretable geometric evidence for detection decisions. By moving beyond black-box detection to interpretable gradient-level forensics, this framework offers practical tools for diagnosing cascading failures in safety-critical MARL systems."
+      },
+      {
+        "paperId": "aa775fdf5cd5bc5089ed73fa70e9e3e102f5070a",
+        "externalIds": {
+          "ArXiv": "2603.23419",
+          "CorpusId": 286774548
+        },
+        "url": "https://www.semanticscholar.org/paper/aa775fdf5cd5bc5089ed73fa70e9e3e102f5070a",
+        "title": "Biased Error Attribution in Multi-Agent Human-AI Systems Under Delayed Feedback",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 35,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.23419, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2425459959",
+            "name": "Teerthaa Parakh"
+          },
+          {
+            "authorId": "2349261621",
+            "name": "Karen M. Feigh"
+          }
+        ],
+        "abstract": "Human decision-making is strongly influenced by cognitive biases, particularly under conditions of uncertainty and risk. While prior work has examined bias in single-step decisions with immediate outcomes and in human interaction with a single autonomous agent, comparatively little attention has been paid to decision-making under delayed outcomes involving multiple AI agents, where decisions at each step affect subsequent states. In this work, we study how delayed outcomes shape decision-making and responsibility attribution in a multi-agent human-AI task. Using a controlled game-based experiment, we analyze how participants adjust their behavior following positive and negative outcomes. We observe asymmetric responses to gains and losses, with stronger corrective adjustments after negative outcomes. Importantly, participants often fail to correctly identify the actions that caused failure and misattribute responsibility across AI agents, leading to systematic revisions of decisions that are weakly related to the underlying causes of poor performance. We refer to this phenomenon as a form of attribution bias, manifested as biased error attribution under delayed feedback. Our findings highlight how cognitive biases can be amplified in human-AI systems with delayed outcomes and multiple autonomous agents, underscoring the need for decision-support systems that better support causal understanding and learning over time."
+      },
+      {
+        "paperId": "977523847c3593f4abb7fddbf524db4e3a53615c",
+        "externalIds": {
+          "ArXiv": "2604.16339",
+          "CorpusId": 287618044
+        },
+        "url": "https://www.semanticscholar.org/paper/977523847c3593f4abb7fddbf524db4e3a53615c",
+        "title": "Semantic Consensus: Process-Aware Conflict Detection and Resolution for Enterprise Multi-Agent LLM Systems",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 23,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.16339, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2385466976",
+            "name": "Vivek Acharya"
+          }
+        ],
+        "abstract": "Multi-agent large language model (LLM) systems are rapidly emerging as the dominant architecture for enterprise AI automation, yet production deployments exhibit failure rates between 41% and 86.7%, with nearly 79% of failures originating from specification and coordination issues rather than model capability limitations. This paper identifies Semantic Intent Divergence--the phenomenon whereby cooperating LLM agents develop inconsistent interpretations of shared objectives due to siloed context and absent process models--as a primary yet formally unaddressed root cause of multi-agent failure in enterprise settings. We propose the Semantic Consensus Framework (SCF), a process-aware middleware comprising six components: a Process Context Layer for shared operational semantics, a Semantic Intent Graph for formal intent representation, a Conflict Detection Engine for real-time identification of contradictory, contention-based, and causally invalid intent combinations, a Consensus Resolution Protocol using a policy--authority--temporal hierarchy, a Drift Monitor for detecting gradual semantic divergence, and a Process-Aware Governance Integration layer for organizational policy enforcement. Evaluation across 600 runs spanning three multi-agent frameworks (AutoGen, CrewAI, LangGraph) and four enterprise scenarios demonstrates that SCF is the only approach to achieve 100% workflow completion--compared to 25.1% for the next-best baseline--while detecting 65.2% of semantic conflicts with 27.9% precision and providing complete governance audit trails. The framework is protocol-agnostic and compatible with MCP and A2A communication standards."
+      },
+      {
+        "paperId": "262885d75b539ecaa9b5246e326252c4e40f88a2",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2601-04285",
+          "ArXiv": "2601.04285",
+          "DOI": "10.2514/6.2026-1203",
+          "CorpusId": 284543913
+        },
+        "url": "https://www.semanticscholar.org/paper/262885d75b539ecaa9b5246e326252c4e40f88a2",
+        "title": "A Future Capabilities Agent for Tactical Air Traffic Control",
+        "venue": "AIAA SCITECH 2026 Forum",
+        "year": 2026,
+        "referenceCount": 35,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.04285, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2073181864",
+            "name": "Paul Kent"
+          },
+          {
+            "authorId": "46244503",
+            "name": "George De Ath"
+          },
+          {
+            "authorId": "2193969",
+            "name": "M. Layton"
+          },
+          {
+            "authorId": "2403191635",
+            "name": "A. Hart"
+          },
+          {
+            "authorId": "2246887039",
+            "name": "R. Everson"
+          },
+          {
+            "authorId": "2374472788",
+            "name": "Ben Carvell"
+          }
+        ],
+        "abstract": "Escalating air traffic demand is driving the adoption of automation to support air traffic controllers, but existing approaches face a trade-off between safety assurance and interpretability. Optimisation-based methods such as reinforcement learning offer strong performance but are difficult to verify and explain, while rules-based systems are transparent yet rarely check safety under uncertainty. This paper outlines Agent Mallard, a forward-planning, rules-based agent for tactical control in systemised airspace that embeds a stochastic digital twin directly into its conflict-resolution loop. Mallard operates on predefined GPS-guided routes, reducing continuous 4D vectoring to discrete choices over lanes and levels, and constructs hierarchical plans from an expert-informed library of deconfliction strategies. A depth-limited backtracking search uses causal attribution, topological plan splicing, and monotonic axis constraints to seek a complete safe plan for all aircraft, validating each candidate manoeuvre against uncertain execution scenarios (e.g., wind variation, pilot response, communication loss) before commitment. Preliminary walkthroughs with UK controllers and initial tests in the BluebirdDT airspace digital twin indicate that Mallard's behaviour aligns with expert reasoning and resolves conflicts in simplified scenarios. The architecture is intended to combine model-based safety assessment, interpretable decision logic, and tractable computational performance in future structured en-route environments."
+      },
+      {
+        "paperId": "4a0028f10e523e99b2b0410785f3e7fa1ffabc0c",
+        "externalIds": {
+          "DOI": "10.3390/electronics15102078",
+          "CorpusId": 288237202
+        },
+        "url": "https://www.semanticscholar.org/paper/4a0028f10e523e99b2b0410785f3e7fa1ffabc0c",
+        "title": "MOSAIC: A Cognitively Motivated Multi-Agent Framework for Interpretable and Training-Free Empathetic Dialogue",
+        "venue": "Electronics",
+        "year": 2026,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/electronics15102078?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/electronics15102078, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2335547912",
+            "name": "Kai Liu"
+          },
+          {
+            "authorId": "2407815916",
+            "name": "Hangyu Xiong"
+          },
+          {
+            "authorId": "2429701214",
+            "name": "Jinyi Zhang"
+          },
+          {
+            "authorId": "2334874210",
+            "name": "Min Peng"
+          }
+        ],
+        "abstract": "Empathetic dialogue systems built upon large language models overwhelmingly adopt a monolithic inference paradigm that processes emotion perception, causal reasoning, memory retrieval, and response planning within a single forward pass without architecturally enforced intermediate representations, forfeiting intermediate-state transparency and long-horizon personalization. Drawing on neuroscientific and cognitive\u2013psychological evidence that human empathy is functionally dissociable, we present MOSAIC (Multi-agent Orchestration with Structured Affective memory for Interpretable empathiC dialogue), a training-free framework that operationalizes empathetic dialogue as a four-stage cognitive pipeline: affective perception, causal appraisal, episodic memory retrieval, and response synthesis. Three innovations distinguish MOSAIC from prior work: (1) a cognitively motivated modular architecture whose functionally dissociable stages enable post hoc failure attribution through logged intermediate states; (2) a hierarchical three-tier emotional memory\u2014perceptual, semantic, and episodic\u2014coupled with adaptive three-dimensional retrieval over emotion, situation, and coping-strategy cues; and (3) a heterogeneous model orchestration strategy coordinating open-source and API-accessible models through role-specific chain-of-thought prompts, requiring no task-specific fine-tuning. We note that the EmpatheticDialogues evaluation pre-populates the memory store with 200 training-split episodes prior to test-set interaction, a data-access asymmetry relative to single-model baselines that must be borne in mind when interpreting comparative results. Experiments on EmpatheticDialogues and ESConv show that MOSAIC achieves a 76.4% weighted F1 and an empathy score of 3.87 (on a 1\u20135 Likert scale) and that it improves over single-model, training-free baselines on aggregate empathy and\u2014most prominently\u2014on human-rated personalization (3.67 vs. 3.24 against Claude-3.5 five-shot, d=0.48). We caution that the comparison against training-free baselines is not data access-controlled (see the cold-start discussion in Methods); the personalization advantage, supported by the ablation without the Event Agent, is the result we treat as the primary practical contribution of this work."
+      },
+      {
+        "paperId": "1031b38bc422b516fb9cd3163bb3d07afd0bf866",
+        "externalIds": {
+          "ArXiv": "2605.22842",
+          "CorpusId": 288651065
+        },
+        "url": "https://www.semanticscholar.org/paper/1031b38bc422b516fb9cd3163bb3d07afd0bf866",
+        "title": "The Misattribution Gap: When Memory Poisoning Looks Like Model Failure in Agentic AI Systems",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 40,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.22842, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2337117049",
+            "name": "Tanzim Ahad"
+          },
+          {
+            "authorId": "2199265355",
+            "name": "Ismail Hossain"
+          },
+          {
+            "authorId": null,
+            "name": "Md Jahangir Alam"
+          },
+          {
+            "authorId": "2199265664",
+            "name": "Sai Puppala"
+          },
+          {
+            "authorId": "2275617168",
+            "name": "Syed Bahauddin Alam"
+          },
+          {
+            "authorId": "36551378",
+            "name": "Sajedul Talukder"
+          }
+        ],
+        "abstract": "Multi-agent AI pipelines typically assume that agent misconduct originates from model misalignment. We identify a structural failure in this assumption, the \\emph{Misattribution Gap}, where memory-layer attacks produce behaviors indistinguishable from model failure, causing defenders to apply the wrong remediation. We formalize \\emph{Semantic Norm Drift} (SND) as a third path to agent misconduct, distinct from emergent misalignment and collusion. In SND, a policy-formatted document enters a shared vector store through normal uploads and later reappears as trusted system context after provenance is lost through a Trust Laundering Chain. Across 64 documented failures, attribution systems consistently blamed the model. Four safety classifiers, including one trained on memory poisoning, produced zero detections across 510 checkpoints. In 59 of 65 valid cases, agents explicitly cited the injected document as normative authority before complying. The attack requires no trigger, model access, or repeated interaction, achieves full effect within five sessions, and persists indefinitely. We introduce Counterfactual Composition Testing, which identifies the causal entry with 87.5% accuracy and zero false positives, while a forensics baseline fails across all 25 scenarios. We further prove the Retrieval-Coverage Dilemma, showing that stronger evasion inherently weakens the attack, limiting adaptive bypass strategies. Finally, we propose Memory-Persistent Information-Flow Control, which blocks 97% of attacks at the cross-session boundary where prior defenses fail. We release the SND Corpus, the first adversarial memory benchmark with temporal persistence and multi-agent composition across financial and Health Care domains."
+      },
+      {
+        "paperId": "9761114758e567b139ecbadba2ee651ac6978d4a",
+        "externalIds": {
+          "ArXiv": "2603.13236",
+          "CorpusId": 286568590
+        },
+        "url": "https://www.semanticscholar.org/paper/9761114758e567b139ecbadba2ee651ac6978d4a",
+        "title": "Human Attribution of Causality to AI Across Agency, Misuse, and Misalignment",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 55,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.13236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2325954429",
+            "name": "Mar\u00eda Victoria Carro"
+          },
+          {
+            "authorId": "1953585",
+            "name": "D. Lagnado"
+          }
+        ],
+        "abstract": "AI-related incidents are becoming increasingly frequent and severe, ranging from safety failures to misuse by malicious actors. In such complex situations, identifying which elements caused an adverse outcome, the problem of cause selection, is a critical first step for establishing liability. This paper investigates folk perceptions of causal responsibility in causal chain structures when AI systems are involved in harmful outcomes. We conduct human experiments to examine judgments of causality, blame, foreseeability, and counterfactual reasoning. Our findings show that: (1) When AI agency was moderate (human sets the goal, AI determines the means) or high (AI sets the goal and the means), participants attributed greater causal responsibility to the AI. However, under low AI agency (where a human sets both a goal and means) participants assigned greater causal responsibility to the human despite their temporal distance from the outcome and despite both agents intended it, suggesting an effect of autonomy; (2) When we reversed roles between human and AI, participants consistently judged the human as more causal, even when both agents perform the same action; (3) The developer, despite being distant in the chain, was judged highly causal, reducing causal attributions to the human user but not to the AI; (4) Decomposing the AI into a large language model and an agentic component showed that the agentic part was judged as more causal in the chain. Overall, our research provides evidence on how people perceive the causal contribution of AI in both misuse and misalignment scenarios, and how these judgments interact with the roles of users and developers, key actors in assigning responsibility. These findings can inform the design of liability frameworks for AI-caused harms and shed light on how intuitive judgments shape social and policy debates surrounding real-world AI-related incidents."
+      },
+      {
+        "paperId": "fe289ddfb478a17d66a56760a2dd7c8baa806584",
+        "externalIds": {
+          "DOI": "10.3390/disabilities6030049",
+          "CorpusId": 288513238
+        },
+        "url": "https://www.semanticscholar.org/paper/fe289ddfb478a17d66a56760a2dd7c8baa806584",
+        "title": "Beyond Feedback: A Rhetorical Analysis of Not-Upheld Complaints in Adult Neurodevelopmental Assessment",
+        "venue": "Disabilities",
+        "year": 2026,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/disabilities6030049?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/disabilities6030049, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10260030",
+            "name": "M. Adamou"
+          },
+          {
+            "authorId": "8270398",
+            "name": "N. Kyriakidou"
+          },
+          {
+            "authorId": "2437502655",
+            "name": "Sarah Lobley"
+          }
+        ],
+        "abstract": "Objective: To analyse the rhetorical strategies employed in formal complaints regarding adult Attention Deficit Hyperactivity Disorder and Autism assessments, specifically where no service failure was identified.Methods: A rhetorical analysis was conducted on 48 complaints determined to be not upheld overall, submitted to a UK NHS Trust between 2024 and 2025. Results: Complainants demonstrated high rhetorical sophistication, frequently deploying a \u201cTriple Core\u201d strategy: Causal Attribution (blaming the service for life failures), Emotional Impact Description (framing dissatisfaction as medical trauma), and Procedural Challenge (alleging administrative breach). A minority (18.8%) employed economic arguments, whilst 81.2% included specific outcome demands, such as a prescription or a specific diagnosis. Conclusions: Complaints in this area of clinical practice demonstrate sophisticated rhetorical construction, functioning as instruments of organisational pressure. The \u201cTriple Core\u201d strategy creates an epistemic conflict where clinical judgement is contested by the patient\u2019s lived experience narrative. These findings suggest that high complaint volumes may reflect a systemic gap between public expectation and clinical criteria rather than safety failures."
+      },
+      {
+        "paperId": "8471f7c218f3d1231ca7e6725f0423ae5c46cf2f",
+        "externalIds": {
+          "ArXiv": "2604.27132",
+          "CorpusId": 287915722
+        },
+        "url": "https://www.semanticscholar.org/paper/8471f7c218f3d1231ca7e6725f0423ae5c46cf2f",
+        "title": "TRUST: A Framework for Decentralized AI Service v.0.1",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.27132, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2295597018",
+            "name": "Yu-Chao Huang"
+          },
+          {
+            "authorId": "2354228808",
+            "name": "Zhen Tan"
+          },
+          {
+            "authorId": "2342985961",
+            "name": "Mohan Zhang"
+          },
+          {
+            "authorId": "2253560631",
+            "name": "Pingzhi Li"
+          },
+          {
+            "authorId": "2310183683",
+            "name": "Zhuoying Zhang"
+          },
+          {
+            "authorId": "2276535128",
+            "name": "Tianlong Chen"
+          }
+        ],
+        "abstract": "Large Reasoning Models (LRMs) and Multi-Agent Systems (MAS) in high-stakes domains demand reliable verification, yet centralized approaches suffer four limitations: (1) Robustness, with single points of failure vulnerable to attacks and bias; (2) Scalability, as reasoning complexity creates bottlenecks; (3) Opacity, as hidden auditing erodes trust; and (4) Privacy, as exposed reasoning traces risk model theft. We introduce TRUST (Transparent, Robust, and Unified Services for Trustworthy AI), a decentralized framework with three innovations: (i) Hierarchical Directed Acyclic Graphs (HDAGs) that decompose Chain-of-Thought reasoning into five abstraction levels for parallel distributed auditing; (ii) the DAAN protocol, which projects multi-agent interactions into Causal Interaction Graphs (CIGs) for deterministic root-cause attribution; and (iii) a multi-tier consensus mechanism among computational checkers, LLM evaluators, and human experts with stake-weighted voting that guarantees correctness under 30% adversarial participation. We prove a Safety-Profitability Theorem ensuring honest auditors profit while malicious actors incur losses. All decisions are recorded on-chain, while privacy-by-design segmentation prevents reconstruction of proprietary logic. Across multiple LLMs and benchmarks, TRUST attains 72.4% accuracy (4-18% above baselines) and remains resilient against 20% corruption. DAAN reaches 70% root-cause attribution (vs. 54-63% for standard methods) with 60% token savings. Human studies validate the design (F1 = 0.89, Brier = 0.074). The framework supports (A1) decentralized auditing, (A2) tamper-proof leaderboards, (A3) trustless data annotation, and (A4) governed autonomous agents, pioneering decentralized AI auditing for safe, accountable deployment of reasoning-capable systems."
+      },
+      {
+        "paperId": "1c3af29284cfc881da94235c749771f8f1d6f675",
+        "externalIds": {
+          "ArXiv": "2604.04269",
+          "CorpusId": 287201391
+        },
+        "url": "https://www.semanticscholar.org/paper/1c3af29284cfc881da94235c749771f8f1d6f675",
+        "title": "Beyond Fluency: Toward Reliable Trajectories in Agentic IR",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 51,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.04269, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2079873547",
+            "name": "Anu Sinha"
+          },
+          {
+            "authorId": "2255158300",
+            "name": "Srivaths Ranganathan"
+          },
+          {
+            "authorId": "2284351471",
+            "name": "Debanshu Das"
+          },
+          {
+            "authorId": "2427458694",
+            "name": "Abhishek Dharmaratnakar"
+          }
+        ],
+        "abstract": "Information Retrieval is shifting from passive document ranking toward autonomous agentic workflows that operate in multi-step Reason-Act-Observe loops. In such long-horizon trajectories, minor early errors can cascade, leading to functional misalignment between internal reasoning and external tool execution despite continued linguistic fluency. This position paper synthesizes failure modes observed in industrial agentic systems, categorizing errors across planning, retrieval, reasoning, and execution. We argue that safe deployment requires moving beyond endpoint accuracy toward trajectory integrity and causal attribution. To address compounding error and deceptive fluency, we propose verification gates at each interaction unit and advocate systematic abstention under calibrated uncertainty. Reliable Agentic IR systems must prioritize process correctness and grounded execution over plausible but unverified completion."
+      }
+    ],
+    "openalex": [],
+    "arxiv": [],
+    "github": []
+  }
+}

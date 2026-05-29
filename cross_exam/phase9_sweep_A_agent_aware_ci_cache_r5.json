@@ -1,0 +1,1221 @@
+{
+  "idea": "A_agent_aware_ci_cache",
+  "query": "agent cache coding infrastructure observability",
+  "sources": {
+    "s2": [
+      {
+        "paperId": "0e465e7e8502cc8ff9c8272d1cc74ec034353ecb",
+        "externalIds": {
+          "DBLP": "conf/pacmi/ZhengHYQ25",
+          "ArXiv": "2508.02736",
+          "DOI": "10.1145/3766882.3767169",
+          "CorpusId": 280526935
+        },
+        "url": "https://www.semanticscholar.org/paper/0e465e7e8502cc8ff9c8272d1cc74ec034353ecb",
+        "title": "AgentSight: System-Level Observability for AI Agents Using eBPF",
+        "venue": "PACMI@SOSP",
+        "year": 2025,
+        "referenceCount": 23,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.02736, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2267029413",
+            "name": "Yusheng Zheng"
+          },
+          {
+            "authorId": "2266789329",
+            "name": "Yanpeng Hu"
+          },
+          {
+            "authorId": "2266716163",
+            "name": "Tong Yu"
+          },
+          {
+            "authorId": "2366423145",
+            "name": "Andi Quinn"
+          }
+        ],
+        "abstract": "Modern software infrastructure increasingly relies on LLM agents for development and maintenance, such as Claude Code and Gemini-cli. However, these AI agents differ fundamentally from traditional deterministic software, posing a significant challenge to conventional monitoring and debugging. This creates a critical semantic gap: existing tools observe either an agent's high-level intent (via LLM prompts) or its low-level actions (e.g., system calls), but cannot correlate these two views. This blindness makes it difficult to distinguish between benign operations, malicious attacks, and costly failures. We introduce AgentSight, an AgentOps observability framework that bridges this semantic gap using a hybrid approach. Our approach, boundary tracing, monitors agents from outside their application code at stable system interfaces using eBPF. AgentSight intercepts TLS-encrypted LLM traffic to extract semantic intent, monitors kernel events to observe system-wide effects, and causally correlates these two streams across process boundaries using a real-time engine and secondary LLM analysis. This instrumentation-free technique is framework-agnostic, resilient to rapid API changes, and incurs less than 3% performance overhead. Our evaluation shows AgentSight detects prompt injection attacks, identifies resource-wasting reasoning loops, and reveals hidden coordination bottlenecks in multi-agent systems. AgentSight is released as an open-source project at https://github.com/eunomia-bpf/agentsight."
+      },
+      {
+        "paperId": "8bc7555fc18b00330a0794188f6625e50669574c",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2509-02449",
+          "ArXiv": "2509.02449",
+          "DOI": "10.48550/arXiv.2509.02449",
+          "CorpusId": 281079988
+        },
+        "url": "https://www.semanticscholar.org/paper/8bc7555fc18b00330a0794188f6625e50669574c",
+        "title": "KubeIntellect: A Modular LLM-Orchestrated Agent Framework for End-to-End Kubernetes Management",
+        "venue": "arXiv.org",
+        "year": 2025,
+        "referenceCount": 7,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.02449, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2046824417",
+            "name": "Mohsen Seyedkazemi Ardebili"
+          },
+          {
+            "authorId": "2266400010",
+            "name": "Andrea Bartolini"
+          }
+        ],
+        "abstract": "Kubernetes has become the foundation of modern cloud-native infrastructure, yet its management remains complex and fragmented. Administrators must navigate a vast API surface, manage heterogeneous workloads, and coordinate tasks across disconnected tools - often requiring precise commands, YAML configuration, and contextual expertise. This paper presents KubeIntellect, a Large Language Model (LLM)-powered system for intelligent, end-to-end Kubernetes control. Unlike existing tools that focus on observability or static automation, KubeIntellect supports natural language interaction across the full spectrum of Kubernetes API operations, including read, write, delete, exec, access control, lifecycle, and advanced verbs. The system uses modular agents aligned with functional domains (e.g., logs, metrics, RBAC), orchestrated by a supervisor that interprets user queries, maintains workflow memory, invokes reusable tools, or synthesizes new ones via a secure Code Generator Agent. KubeIntellect integrates memory checkpoints, human-in-the-loop clarification, and dynamic task sequencing into a structured orchestration framework. Evaluation results show a 93% tool synthesis success rate and 100% reliability across 200 natural language queries, demonstrating the system's ability to operate efficiently under diverse workloads. An automated demo environment is provided on Azure, with additional support for local testing via kind. This work introduces a new class of interpretable, extensible, and LLM-driven systems for managing complex infrastructure."
+      },
+      {
+        "paperId": "ff63ed4c5ad91db3974a318259955302387b35ca",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2602-02585",
+          "ArXiv": "2602.02585",
+          "DOI": "10.48550/arXiv.2602.02585",
+          "CorpusId": 285275725
+        },
+        "url": "https://www.semanticscholar.org/paper/ff63ed4c5ad91db3974a318259955302387b35ca",
+        "title": "Agentic Observability: Automated Alert Triage for Adobe E-Commerce",
+        "venue": "arXiv.org",
+        "year": 2026,
+        "referenceCount": 5,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.02585, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48736679",
+            "name": "Aprameya Bharadwaj"
+          },
+          {
+            "authorId": "2391256092",
+            "name": "K. Tu"
+          }
+        ],
+        "abstract": "Modern enterprise systems exhibit complex interdependencies that make observability and incident response increasingly challenging. Manual alert triage, which typically involves log inspection, API verification, and cross-referencing operational knowledge bases, remains a major bottleneck in reducing mean recovery time (MTTR). This paper presents an agentic observability framework deployed within Adobe's e-commerce infrastructure that autonomously performs alert triage using a ReAct paradigm. Upon alert detection, the agent dynamically identifies the affected service, retrieves and analyzes correlated logs across distributed systems, and plans context-dependent actions such as handbook consultation, runbook execution, or retrieval-augmented analysis of recently deployed code. Empirical results from production deployment indicate a 90% reduction in mean time to insight compared to manual triage, while maintaining comparable diagnostic accuracy. Our results show that agentic AI enables an order-of-magnitude reduction in triage latency and a step-change in resolution accuracy, marking a pivotal shift toward autonomous observability in enterprise operations."
+      },
+      {
+        "paperId": "93d8f04eeb2d3fb53de9d2594fa075b2fa3cfb69",
+        "externalIds": {
+          "ArXiv": "2605.04785",
+          "CorpusId": 287982169
+        },
+        "url": "https://www.semanticscholar.org/paper/93d8f04eeb2d3fb53de9d2594fa075b2fa3cfb69",
+        "title": "AgentTrust: Runtime Safety Evaluation and Interception for AI Agent Tool Use",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 33,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.04785, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2181967397",
+            "name": "Chen Yang"
+          }
+        ],
+        "abstract": "Modern AI agents execute real-world side effects through tool calls such as file operations, shell commands, HTTP requests, and database queries. A single unsafe action, including accidental deletion, credential exposure, or data exfiltration, can cause irreversible harm. Existing defenses are incomplete: post-hoc benchmarks measure behavior after execution, static guardrails miss obfuscation and multi-step context, and infrastructure sandboxes constrain where code runs without understanding what an action means. We present AgentTrust, a runtime safety layer that intercepts agent tool calls before execution and returns a structured verdict: allow, warn, block, or review. AgentTrust combines a shell deobfuscation normalizer, SafeFix suggestions for safer alternatives, RiskChain detection for multi-step attack chains, and a cache-aware LLM-as-Judge for ambiguous inputs. We release a 300-scenario benchmark across six risk categories and an additional 630 independently constructed real-world adversarial scenarios. On the internal benchmark, the production-only ruleset achieves 95.0% verdict accuracy and 73.7% risk-level accuracy at low-millisecond end-to-end latency. On the 630-scenario benchmark, evaluated under a patched ruleset and not claimed as zero-shot, AgentTrust achieves 96.7% verdict accuracy, including about 93% on shell-obfuscated payloads. AgentTrust is released under the AGPL-3.0 license and provides a Model Context Protocol server for MCP-compatible agents."
+      },
+      {
+        "paperId": "1ec2e677f37b2087e1ec4e80576e2ef7a4803f79",
+        "externalIds": {
+          "ArXiv": "2603.13605",
+          "DOI": "10.1145/3786335.3813227",
+          "CorpusId": 286568527
+        },
+        "url": "https://www.semanticscholar.org/paper/1ec2e677f37b2087e1ec4e80576e2ef7a4803f79",
+        "title": "Orla: A Library for Serving LLM-Based Multi-Agent Systems",
+        "venue": "Proceedings of the ACM Conference on AI and Agentic Systems",
+        "year": 2026,
+        "referenceCount": 18,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.13605, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2282961160",
+            "name": "Rana Shahout"
+          },
+          {
+            "authorId": "2303660419",
+            "name": "Hayder Tirmazi"
+          },
+          {
+            "authorId": "2360462861",
+            "name": "Minlan Yu"
+          },
+          {
+            "authorId": "2248428849",
+            "name": "Michael Mitzenmacher"
+          }
+        ],
+        "abstract": "We introduce Orla, a library for constructing and running LLM-based agentic systems. Modern agentic applications consist of workflows that combine multiple LLM inference steps, tool calls, and heterogeneous infrastructure. Today, developers typically build these systems by manually composing orchestration code with LLM serving engines and tool execution logic. Orla provides a general abstraction that separates request execution from workflow-level policy. It acts as a serving layer above existing LLM inference engines: developers define workflows composed of stages, while Orla manages how those stages are mapped, executed, and coordinated across models and backends. It provides agent-level control through three mechanisms: a stage mapper, which assigns each stage to an appropriate model and backend; a workflow orchestrator, which schedules stages and manages their resources and context; and a memory manager, which manages inference state such as the KV cache across workflow boundaries. We demonstrate Orla with a customer support workflow that exercises many of its capabilities. We evaluate Orla on two datasets, showing that stage mapping improves latency and cost compared to a single-model vLLM baseline, while workflow-level cache management reduces time-to-first-token."
+      },
+      {
+        "paperId": "3e00ce67e42215dd85fdbc1b881debdd1571889f",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2502-19717",
+          "ArXiv": "2502.19717",
+          "DOI": "10.48550/arXiv.2502.19717",
+          "CorpusId": 276647939
+        },
+        "url": "https://www.semanticscholar.org/paper/3e00ce67e42215dd85fdbc1b881debdd1571889f",
+        "title": "Exponential Topology-enabled Scalable Communication in Multi-agent Reinforcement Learning",
+        "venue": "International Conference on Learning Representations",
+        "year": 2025,
+        "referenceCount": 56,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.19717, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2276448213",
+            "name": "Xinran Li"
+          },
+          {
+            "authorId": "2284816195",
+            "name": "Xiaolu Wang"
+          },
+          {
+            "authorId": "2303257958",
+            "name": "Chenjia Bai"
+          },
+          {
+            "authorId": "2276524447",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": "In cooperative multi-agent reinforcement learning (MARL), well-designed communication protocols can effectively facilitate consensus among agents, thereby enhancing task performance. Moreover, in large-scale multi-agent systems commonly found in real-world applications, effective communication plays an even more critical role due to the escalated challenge of partial observability compared to smaller-scale setups. In this work, we endeavor to develop a scalable communication protocol for MARL. Unlike previous methods that focus on selecting optimal pairwise communication links-a task that becomes increasingly complex as the number of agents grows-we adopt a global perspective on communication topology design. Specifically, we propose utilizing the exponential topology to enable rapid information dissemination among agents by leveraging its small-diameter and small-size properties. This approach leads to a scalable communication protocol, named ExpoComm. To fully unlock the potential of exponential graphs as communication topologies, we employ memory-based message processors and auxiliary tasks to ground messages, ensuring that they reflect global information and benefit decision-making. Extensive experiments on large-scale cooperative benchmarks, including MAgent and Infrastructure Management Planning, demonstrate the superior performance and robust zero-shot transferability of ExpoComm compared to existing communication strategies. The code is publicly available at https://github.com/LXXXXR/ExpoComm."
+      },
+      {
+        "paperId": "13306ebf421b00ecc7a5d04eb76f8c5438be1b6e",
+        "externalIds": {
+          "DBLP": "conf/ic2e/ProllW25",
+          "DOI": "10.1109/IC2E65552.2025.00008",
+          "CorpusId": 281683956
+        },
+        "url": "https://www.semanticscholar.org/paper/13306ebf421b00ecc7a5d04eb76f8c5438be1b6e",
+        "title": "SaaS Observability on the Microsoft Power Platform and its Performance Impacts",
+        "venue": "2025 IEEE International Conference on Cloud Engineering (IC2E)",
+        "year": 2025,
+        "referenceCount": 28,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IC2E65552.2025.00008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IC2E65552.2025.00008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2386135542",
+            "name": "Robert Pr\u00f6ll"
+          },
+          {
+            "authorId": "2385574664",
+            "name": "Markus Weninger"
+          }
+        ],
+        "abstract": "Modern Software as a Service (SaaS) platforms, such as the Microsoft Power Platform, simplify maintenance efforts through abstraction of underlying layers such as managing server infrastructure or OS-level configurations. Nevertheless, they still allow custom code extensions to extend and customize the application behavior. Yet, this implies restricted control and limited insights with respect to performance.Often, built-in performance reportings do not provide enough detail for efficient problem root cause analysis. Open standards, such as OpenTelemetry, make it easier to implement a more advanced aligned tracing ecosystem. Yet, while monitoring on traditional, non-cloud systems has been thoroughly studied, collecting telemetry data on SaaS systems faces many more complex challenges such as sandboxing, e.g., limited API access, or collecting end-to-end traces through multiple distributed entry points. Besides platform experience, deep technical knowledge about serialization, transmission, and caching costs is essential to understand the process and assess the performance overhead introduced by collecting telemetry data.In this work, we discuss common challenges regarding SaaS observability and the performance impact that telemetry data collection introduces. For this, we modify Intermediate Language (IL) code, i.e., already compiled code, on the Microsoft Power Platform to collect telemetry data for each method execution. A key finding is that a significant and often unreported portion of performance overhead originates from the SaaS platform itself, a crucial distinction from the overhead introduced by telemetry collection. Finally, we propose a concept for adaptive telemetry collection based on execution plan prediction, which aims to balance observability detail with performance overhead by estimating monitoring costs."
+      },
+      {
+        "paperId": "4b20b13f3fd164c461cd2690c2e3fae11dd28a0d",
+        "externalIds": {
+          "DOI": "10.14722/ndss.2026.240200",
+          "CorpusId": 286586804
+        },
+        "url": "https://www.semanticscholar.org/paper/4b20b13f3fd164c461cd2690c2e3fae11dd28a0d",
+        "title": "When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures",
+        "venue": "Proceedings 2026 Network and Distributed System Security Symposium",
+        "year": 2026,
+        "referenceCount": 63,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.14722/ndss.2026.240200?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14722/ndss.2026.240200, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2349665188",
+            "name": "Guanlong Wu"
+          },
+          {
+            "authorId": "2267349086",
+            "name": "Tao Wang"
+          },
+          {
+            "authorId": "2319234829",
+            "name": "Yao Zhang"
+          },
+          {
+            "authorId": "2319241175",
+            "name": "Zheng Zhang"
+          },
+          {
+            "authorId": "2287082040",
+            "name": "Jianyu Niu"
+          },
+          {
+            "authorId": "2319167996",
+            "name": "Ye Wu"
+          },
+          {
+            "authorId": "2321485569",
+            "name": "Yinqian Zhang"
+          }
+        ],
+        "abstract": "\u2014The emergence of large language models (LLMs) has enabled a wide range of applications, including code generation, chatbots, and AI agents. However, deploying these applications faces substantial challenges in terms of cost and efficiency. One notable optimization to address these challenges is semantic caching, which reuses query-response pairs across users based on semantic similarity. This mechanism has gained significant traction in both academia and industry and has been integrated into the LLM serving infrastructure of cloud providers such as Azure, AWS, and Alibaba. This paper is the first to show that semantic caching is vulnerable to cache poisoning attacks, where an attacker injects crafted cache entries to cause others to receive attacker-defined responses. We demonstrate the semantic cache poisoning attack in diverse scenarios and confirm its practicality across all three major public clouds. Building on the attack, we evaluate existing adversarial prompting defenses and find they are ineffective against semantic cache poisoning, leading us to propose a new defense mechanism that demonstrates improved protection compared to existing approaches, though complete mitigation remains challenging. Our study reveals that cache poisoning, a long-standing security concern, has re-emerged in LLM systems. While our analysis focuses on semantic cache, the underlying risks may extend to other types of caching mechanisms used in LLM systems."
+      },
+      {
+        "paperId": "8ac30c29b98b6ee5725d77f8b80df79fa83a6444",
+        "externalIds": {
+          "ArXiv": "2605.24110",
+          "CorpusId": 288670265
+        },
+        "url": "https://www.semanticscholar.org/paper/8ac30c29b98b6ee5725d77f8b80df79fa83a6444",
+        "title": "EvoCode-Bench: Evaluating Coding Agents in Multi-Turn Iterative Interactions",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 37,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.24110, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2402842826",
+            "name": "Haiyang Shen"
+          },
+          {
+            "authorId": "2380630492",
+            "name": "Xuanzhong Chen"
+          },
+          {
+            "authorId": "2239453989",
+            "name": "Wen Xu"
+          },
+          {
+            "authorId": "2382033236",
+            "name": "Yun Ma"
+          },
+          {
+            "authorId": "2354237849",
+            "name": "Liangqiang Chen"
+          },
+          {
+            "authorId": "2393037478",
+            "name": "Kuan Li"
+          }
+        ],
+        "abstract": "Coding agents are increasingly used as iterative development partners, but most benchmarks still evaluate one specification followed by one final assessment. This leaves out a basic question: can an agent keep its own codebase working as requirements change? We introduce EvoCode-Bench, a benchmark of 26 stateful coding tasks and 227 evaluated rounds. Each task preserves the agent's workspace for 5-15 rounds, states requirements through observable behavior, and uses cumulative executable tests to check new requirements and still-active prior ones. We evaluate 13 coding agents with two metrics: MT@4, a four-attempt fail-stop multi-round score, and SR, a single-round score from a reference-completed prior state. For most agents, SR exceeds MT@4 by 22-40 points. The gap also changes rankings: the highest-SR agent (78.9) ranks only third in persistent execution (44.0 MT@4). Even the strongest agents achieve only about 50% success on multi-turn metrics, and aggregate pass rate drops below half of round-1 performance by round 5. Failure analysis shows tier-dependent behavior: weaker agents fail early, while stronger agents survive long enough to expose specification-tracking and regression failures. We release the benchmark data and Harbor multi-turn infrastructure."
+      },
+      {
+        "paperId": "b8384850e6ad1e4309a42f603f04f734ea46b0be",
+        "externalIds": {
+          "DOI": "10.69888/ftscs.2025.000378",
+          "CorpusId": 281414268
+        },
+        "url": "https://www.semanticscholar.org/paper/b8384850e6ad1e4309a42f603f04f734ea46b0be",
+        "title": "Resilient Middleware Automation Strategies for Cloud-Native Federal Systems: Integration of OpenShift and Azure with DevOps Pipelines",
+        "venue": "FMDB Transactions on Sustainable Computing Systems",
+        "year": 2025,
+        "referenceCount": 0,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.69888/ftscs.2025.000378?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.69888/ftscs.2025.000378, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2381304711",
+            "name": "Naga Venkata Chaitanya Akula"
+          }
+        ],
+        "abstract": "Federal information technology (IT) infrastructures are undergoing a profound transformation as agencies strive to modernize legacy systems and ensure compliance with stringent security and availability mandates. At the heart of this transformation lies the need for resilient, scalable, and secure middleware that can integrate containerised services and orchestrated environments within a hybrid cloud ecosystem. This paper proposes a comprehensive middleware automation strategy leveraging Red Hat OpenShift and Microsoft Azure, driven by Infrastructure-as-Code (IaC), container orchestration, continuous integration and delivery (CI/CD), and observability solutions. The case study presented is derived from a live federal IT implementation designed to support national operations, achieve 99.9% system uptime, and accelerate deployment timelines. Key innovations include the use of Terraform for declarative infrastructure provisioning, Jenkins for pipeline automation, Prometheus and Grafana for observability, and Open Policy Agent (OPA) for policy enforcement. Additionally, cost optimization, disaster recovery, and performance benchmarking are incorporated into the design, creating a robust middleware layer for critical workloads. The integration of resilient middleware strategies has yielded tangible benefits, including a more than 25% improvement in application responsiveness, over 15% savings in cloud infrastructure costs, enhanced SLA compliance, and strong alignment with FISMA, TIC 3.0, and Zero Trust principles."
+      },
+      {
+        "paperId": "d9065a7bc6bfbb71f306b6aed57be367f891dc80",
+        "externalIds": {
+          "ArXiv": "2605.27328",
+          "CorpusId": 288672739
+        },
+        "url": "https://www.semanticscholar.org/paper/d9065a7bc6bfbb71f306b6aed57be367f891dc80",
+        "title": "Governed Evolution of Agent Runtimes through Executable Operational Cognition",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 21,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.27328, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2294025129",
+            "name": "Mariano Garralda-Barrio"
+          }
+        ],
+        "abstract": "Recent advances in agentic systems increasingly treat code as an executable operational substrate rather than as a disposable output artifact. Prior work such as \\emph{Code as Agent Harness} frames validated agent-generated artifacts as runtime entities that can be created, executed, revised, persisted, and reused within long-running cognitive loops. However, the governance, lifecycle management, and operational evolution of such artifacts remain under-specified. This paper proposes a framework for governed runtime evolution in multi-agent systems through executable operational cognition. We formalize agent-generated artifacts as persistent runtime capabilities that progressively become part of the operational substrate rather than transient intermediate outputs. Building on this perspective, we introduce \\emph{HarnessMutation} as a governed mechanism for lifecycle-aware runtime adaptation operating under explicit validation, traceability, evaluation, and rollback constraints. Rather than treating runtime adaptation as unrestricted self-modification, the proposed framework models evolution as a bounded and observable process over persistent operational memory. It further shows how these ideas can be operationalized over modern agent runtimes and governance-oriented orchestration systems, providing a conceptual foundation for adaptive infrastructures whose evolution remains explicit, auditable, and constrained."
+      },
+      {
+        "paperId": "8e565f4ef902daa752a0232b7bbe881562d46974",
+        "externalIds": {
+          "ArXiv": "2604.06688",
+          "CorpusId": 287247646
+        },
+        "url": "https://www.semanticscholar.org/paper/8e565f4ef902daa752a0232b7bbe881562d46974",
+        "title": "When Agent Markets Arrive",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 70,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.06688, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2366173447",
+            "name": "Xuan Liu"
+          },
+          {
+            "authorId": "2302765389",
+            "name": "HaoYang Shang"
+          },
+          {
+            "authorId": "2335083059",
+            "name": "Haojian Jin"
+          }
+        ],
+        "abstract": "AI agents are increasingly transacting on behalf of users -- delegating tasks, spending budgets, and negotiating with unfamiliar counterparties. Unlike human marketplaces, which operate under institutional designs refined over centuries, the rules governing emerging agent marketplaces are being built ad-hoc, and early choices tend to lock in. Understanding what dynamics these rules produce is urgent. We present diagon, a programmable market system serving as a rule-agnostic experimental testbed for institutional design in emerging agent cognitive-labour markets. diagon makes institutional choices experimentally manipulable: heterogeneous tool-using agents post jobs, bid, negotiate, execute, pay, and accumulate reputation, with every mechanism end-to-end observable. We instantiate one market form to demonstrate diagon. We find that market exchange generates more productivity gains over self-sufficient agents, but these gains depend strongly on institutional structure; for example, interventions such as identity transparency and stronger competitive selection can degrade market performance rather than improve it. These findings highlight concrete design requirements for the economic infrastructure of the agent era. Code and data are available at https://github.com/assassin808/diagon."
+      },
+      {
+        "paperId": "3984c5c0ef945eea12c642f4d9f697a2568a1778",
+        "externalIds": {
+          "DBLP": "journals/internet/AbrilRCD25",
+          "DOI": "10.1109/MIC.2025.3645964",
+          "CorpusId": 286012554
+        },
+        "url": "https://www.semanticscholar.org/paper/3984c5c0ef945eea12c642f4d9f697a2568a1778",
+        "title": "AICon: Agentic Intelligence for the Computing Continuum",
+        "venue": "IEEE Internet Computing",
+        "year": 2025,
+        "referenceCount": 22,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MIC.2025.3645964?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MIC.2025.3645964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30601193",
+            "name": "Ildefons Magrans de Abril"
+          },
+          {
+            "authorId": "2410512787",
+            "name": "Nefeli-Marina Rouska"
+          },
+          {
+            "authorId": "2385549243",
+            "name": "Victor Casamayor"
+          },
+          {
+            "authorId": "1691109",
+            "name": "S. Dustdar"
+          },
+          {
+            "authorId": "1691109",
+            "name": "S. Dustdar"
+          }
+        ],
+        "abstract": "Computing continuum systems combine Internet of Things devices, edge, fog, and cloud resources to reduce latency, cost, and energy consumption in highly heterogeneous environments. However, existing simulators that rely on centralized architectures have tightly coupled components, fragile artificial intelligence/machine learning integrations, steep learning curves, and oversimplified agent models. These limitations make it difficult to develop realistic decentralized and resource-aware management approaches. We introduce AICon, an open source Python framework built on YAFS (Yet Another Fog Simulator) that overcomes these issues through a clean, modular three-layer design: infrastructure, application, and a novel management layer composed of autonomous agents. These agents are treated as first-class simulated workloads with realistic features: configurable work\u2013sleep cycles, partial observability, and quality-of-service-aware actions (e.g., scaling application intensity or tuning node performance). AICon significantly lowers the barrier to entry, improves code reuse, and accelerates prototyping and validation of adaptive, decentralized management strategies that optimize service-level objectives under real-world constraints."
+      },
+      {
+        "paperId": "46d5232eef847441aa99b683e906479657ee0fad",
+        "externalIds": {
+          "DOI": "10.22399/ijcesen.4694",
+          "CorpusId": 284651069
+        },
+        "url": "https://www.semanticscholar.org/paper/46d5232eef847441aa99b683e906479657ee0fad",
+        "title": "Becoming a Cloud-Native Architect in the LLM Era: Skills, Tools, and Mindset for the Next Generation",
+        "venue": "International Journal of Computational and Experimental Science and Engineering",
+        "year": 2026,
+        "referenceCount": 18,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.22399/ijcesen.4694?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.22399/ijcesen.4694, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2284044680",
+            "name": "Naveen Kumar Jayakumar"
+          }
+        ],
+        "abstract": "Cloud-native approaches have reshaped the software architect\u2019s role from producing static designs to guiding decisions in complex distributed systems. In the LLM and AI era, architects increasingly treat foundation models as production dependencies, which introduces probabilistic behavior, new security threats [14], and operational quality metrics beyond availability and latency. This evolution demands both deep technical expertise, including containerized workloads, microservices, transient infrastructure, Kubernetes orchestration, service mesh, infrastructure-as-code, observability, and practical AI and LLM systems knowledge, including retrieval architectures and AI agent architectures, and strong organizational capability for collaboration and strategic decision-making. Effective practice relies on distributed-systems patterns for consistency, fault tolerance, and resilience, and on cross-functional leadership with product, security, and business stakeholders. Skill growth is reinforced through structured design reviews, platform engineering work, incident response, open-source contributions, and internal platform development. Core technologies typically include Kubernetes, service mesh implementations, automation tooling, observability stacks, CI/CD frameworks, and AI and LLM infrastructure for model serving, vector search or retrieval components, and agent orchestration. Operating at the intersection of technology and business strategy, cloud-native architects must also define and run AI quality and safety objectives, for example factuality and hallucination reduction, robustness, privacy, and security, supported by evaluation pipelines and governance controls [11, 12, 14, 19]."
+      },
+      {
+        "paperId": "844d064906bddefa14547fb915b771cca3a2cbf2",
+        "externalIds": {
+          "ArXiv": "2605.16265",
+          "CorpusId": 288655729
+        },
+        "url": "https://www.semanticscholar.org/paper/844d064906bddefa14547fb915b771cca3a2cbf2",
+        "title": "AgentWall: A Runtime Safety Layer for Local AI Agents",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 19,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.16265, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2438592797",
+            "name": "A. Aravind"
+          }
+        ],
+        "abstract": "The safety of autonomous AI agents is increasingly recognized as a critical open problem. As agents transition from passive text generators to active actors capable of executing shell commands, modifying files, calling APIs, and browsing the web, the consequences of unsafe or adversarially manipulated behavior become immediate and tangible. Existing AI safety work has focused primarily on model alignment and input filtering, but these approaches do not address what happens at the moment an agent's intent becomes a real action on a real machine. This gap is especially acute in local environments, where developers run agents against their own filesystems, credentials, and infrastructure with little runtime control. This paper introduces AgentWall, a runtime safety and observability layer for local AI agents. AgentWall intercepts every proposed agent action before it reaches the host environment, evaluates it against an explicit declarative policy, requires human approval for sensitive operations, and records a complete execution trail for audit and replay. It is implemented as a policy-enforcing MCP proxy and native OpenClaw plugin, working across Claude Desktop, Cursor, Windsurf, Claude Code, and OpenClaw with a single install command. We present the design, architecture, threat model, and policy model of AgentWall, and demonstrate 92.9% policy enforcement accuracy with sub-millisecond overhead across 14 benchmark tests. AgentWall is open-source at https://github.com/agentwall/Agentwall."
+      },
+      {
+        "paperId": "b049e4bd70bde160bdbb8592f748a7109c2f030b",
+        "externalIds": {
+          "ArXiv": "2511.17649",
+          "DBLP": "journals/corr/abs-2511-17649",
+          "DOI": "10.48550/arXiv.2511.17649",
+          "CorpusId": 283243568
+        },
+        "url": "https://www.semanticscholar.org/paper/b049e4bd70bde160bdbb8592f748a7109c2f030b",
+        "title": "SWITCH: Benchmarking Modeling and Handling of Tangible Interfaces in Long-horizon Embodied Scenarios",
+        "venue": "arXiv.org",
+        "year": 2025,
+        "referenceCount": 33,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.17649, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143453065",
+            "name": "Jieru Lin"
+          },
+          {
+            "authorId": "2336248434",
+            "name": "Zhiwei Yu"
+          },
+          {
+            "authorId": "2047947436",
+            "name": "B\u00f6rje F. Karlsson"
+          }
+        ],
+        "abstract": "Autonomous agents operating in the real world must interact continuously with existing physical and semantic infrastructure, track delayed consequences, and verify outcomes over time. Everyday environments are rich in tangible control interfaces (TCIs)-e.g., light switches, appliance panels, and embedded GUI-posing core challenges for lifelong embodied agents, including partial observability, causal reasoning across time, and failure-aware verification under real-world constraints. Yet, current benchmarks rarely consider such long-horizon interaction and causality requirements. We introduce SWITCH (Semantic World Interface Tasks for Control&Handling), an embodied, task-driven benchmark created through iterative releases to probe these gaps. Its first iteration, SWITCH-Basic, evaluates five complementary abilities-task-aware VQA, semantic UI grounding, action generation, state transition prediction, and result verification-under ego-centric RGB video input and device diversity across 351 tasks spanning 98 real devices/appliances. Results from commercial and open LMMMs reveal systematic failures, highlighting critical gaps for lifelong agent deployment. SWITCH provides data, code, and held-out splits to enable reproducible non-contaminated evaluation and community contributions toward more challenging future iterations of the benchmark and the creation of relevant training data. Benchmark resources are available at: https://github.com/BAAI-Agents/SWITCH."
+      },
+      {
+        "paperId": "d7c5f3708703d63c49e177309d27770b875c9db0",
+        "externalIds": {
+          "DOI": "10.1109/ICSFT66733.2026.11507451",
+          "CorpusId": 288187221
+        },
+        "url": "https://www.semanticscholar.org/paper/d7c5f3708703d63c49e177309d27770b875c9db0",
+        "title": "Deployment Edge: Unified Orchestration for Atomic Full-Stack Delivery",
+        "venue": "2026 International Conference on Smart Futuristic Technology",
+        "year": 2026,
+        "referenceCount": 21,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSFT66733.2026.11507451?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSFT66733.2026.11507451, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2434471253",
+            "name": "Shubhajit Mandal"
+          },
+          {
+            "authorId": "2434458348",
+            "name": "Utkarsh Saraswat"
+          },
+          {
+            "authorId": "2434458214",
+            "name": "Shwetha G. S."
+          },
+          {
+            "authorId": "2392084727",
+            "name": "Shashank Ms"
+          },
+          {
+            "authorId": "2434497877",
+            "name": "Sukruth M"
+          },
+          {
+            "authorId": "2434463246",
+            "name": "Shivakumar B R"
+          }
+        ],
+        "abstract": "The existing paradigm of fragmented infrastructure management and decoupled Continuous Delivery (CD) processes introduces undue cognitive load and significant latency for high-velocity software delivery. This paper presents a novel, integrated Developer Experience (DX) platform that fundamentally addresses these challenges by unifying the build, global distribution, and observability lifecycle for modern multi-tier applications. We propose a resilient orchestration strategy leveraging Asynchronous Webhooks for instantaneous event-driven provisioning and Sandboxed Build Environments (Serverless Docker) to facilitate atomic, zero-downtime application transitions to edge-optimized cloud object storage. Earlier CI/CD solutions often rely on complex, monolithic build agents and lack real-time, high-cardinality observability integrated directly into the deployment process. Our work overcomes this limitation by natively integrating a high-throughput logging and analytics backbone utilizing Apache Kafka for streaming data ingestion and ClickHouse for analytical logging of deployment metrics and application performance. The primary assumption guiding this research is that application state and code are managed within a decentralized Git repository and that the delivery infrastructure supports content-addressable, immutable serving via a reverse proxy and object-storage model. Experimental results validate the system's efficiency, demonstrating a 92% reduction in end-to-end deployment latency compared to legacy VM-based CI agents. Furthermore, the integrated analytics layer enabled the identification and resolution of 85% of critical deployment faults within 60 seconds, validating the high-availability claim. The anonymized dataset detailing deployment build times and log ingestion rates is publicly available to support replicability and future research."
+      },
+      {
+        "paperId": "22b97538f0c621c37488d779ec2edd75eeb00cbc",
+        "externalIds": {
+          "ArXiv": "2605.27492",
+          "CorpusId": 288701116
+        },
+        "url": "https://www.semanticscholar.org/paper/22b97538f0c621c37488d779ec2edd75eeb00cbc",
+        "title": "Benchmarks are Not Enough: RAMP for Runtime Assessing of Agentic Models in Production Systems",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2605.27492, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2292818021",
+            "name": "Yipeng Ouyang"
+          },
+          {
+            "authorId": "2386029827",
+            "name": "Xinmiao Huang"
+          },
+          {
+            "authorId": "2277437383",
+            "name": "Bingjie Liu"
+          },
+          {
+            "authorId": "2335170561",
+            "name": "Zhongchun Zheng"
+          },
+          {
+            "authorId": "2357449868",
+            "name": "Yuhao Gu"
+          },
+          {
+            "authorId": null,
+            "name": "Xianwei Zhang"
+          }
+        ],
+        "abstract": "LLM agents are rapidly evolving from coding assistants into autonomous software engineering systems. However, existing evaluation methodologies remain largely centered on static, isolated, and short-horizon benchmarks that fail to capture the dynamic complexity of real-world production workflows. As a result, benchmark performance may poorly reflect practical capability under realistic runtime environments involving long execution chains, tool interactions, dependency management, and iterative feedback loops. We thus present RAMP, a production-grounded infrastructure for assessing long-horizon software engineering agents. Built upon the YatCC integrated platform, RAMP provides a unified runtime assessment architecture through standardized orchestration and execution interfaces. RAMP introduces realistic compiler-construction workloads with serial dependencies and complex toolchain interactions, together with a staged recovery mechanism for analyzing execution behavior under partial workflow failure. The framework further incorporates utility-oriented multi-dimensional metrics that jointly evaluate outcome quality and process efficiency. We conduct runtime assessments across 15 mainstream models and observe substantial capability degradation that remains largely invisible to conventional isolated benchmarks. Task completion rates progressively collapse across serial workflows, dropping from 100% in the initial stage to only 20% in the final stage, while none of the evaluated models successfully completes the entire pipeline. Runtime analysis reveals systematic failure propagation and significant resource inefficiencies, with computational costs differing by up to three orders of magnitude among comparable models. These findings suggest RAMP advances agentic model evaluation toward continuous, runtime-observable, and production-grounded assessment."
+      },
+      {
+        "paperId": "a496e8b1f6b0a0be3a0a960713b56dde7d50ea45",
+        "externalIds": {
+          "DOI": "10.1145/3805621.3807649",
+          "CorpusId": 287836526
+        },
+        "url": "https://www.semanticscholar.org/paper/a496e8b1f6b0a0be3a0a960713b56dde7d50ea45",
+        "title": "OpenMCP: an open-source self-hosted benchmarking harness for MCP-enabled computer use agents",
+        "venue": "Proceedings of the Sixth European Workshop on Machine Learning and Systems",
+        "year": 2026,
+        "referenceCount": 15,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3805621.3807649?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3805621.3807649, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2053202362",
+            "name": "A. Leon"
+          },
+          {
+            "authorId": "2432081567",
+            "name": "Anup Niroula"
+          },
+          {
+            "authorId": "1807021",
+            "name": "Fraida Fund"
+          }
+        ],
+        "abstract": "The Model Context Protocol (MCP) standardizes how language models connect to external tools and applications, yet existing MCP benchmarks rely on externally hosted LLMs, constraining reproducibility and limiting observable metrics and privacy control. We present OpenMCP, an open-source, self-hosted benchmarking harness for MCP-enabled computer-use agents. Models are served locally via Ollama in Docker containers, giving researchers control over model versions, hardware, and serving configuration. This enables collection of metrics for task completion (success rate, key-step progress), efficiency (energy, GPU utilization, memory), and agent issues (hallucinations, tool-choice confidence, loops). OpenMCP follows a bring-your-own approach: researchers supply models, infrastructure, MCP servers, and tasks, while the harness handles scheduling, isolation, evaluation, and telemetry. We demonstrate OpenMCP on 19 models across 5 families and 6 infrastructure configurations, from datacenter GPUs to edge devices. Code and data are available at https://github.com/AguLeon/OpenMCP."
+      },
+      {
+        "paperId": "119b6cc86eced3d3a37ab40390875a44d49818a0",
+        "externalIds": {
+          "ArXiv": "2505.01658",
+          "DBLP": "journals/corr/abs-2505-01658",
+          "DOI": "10.48550/arXiv.2505.01658",
+          "CorpusId": 278327108
+        },
+        "url": "https://www.semanticscholar.org/paper/119b6cc86eced3d3a37ab40390875a44d49818a0",
+        "title": "A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency",
+        "venue": "ACM Transactions on Intelligent Systems and Technology",
+        "year": 2025,
+        "referenceCount": 42,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.01658, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1936868",
+            "name": "Sihyeong Park"
+          },
+          {
+            "authorId": "2361652279",
+            "name": "Sungryeol Jeon"
+          },
+          {
+            "authorId": "2288067364",
+            "name": "Chaelyn Lee"
+          },
+          {
+            "authorId": "2072816420",
+            "name": "Seokhun Jeon"
+          },
+          {
+            "authorId": "2184266205",
+            "name": "Byung-Soo Kim"
+          },
+          {
+            "authorId": "2349935767",
+            "name": "Jemin Lee"
+          }
+        ],
+        "abstract": "Large language models (LLMs) are widely applied in chatbots, code generators, and search engines. Workload such as chain-of-thought, complex reasoning, and agent services significantly increase inference cost by invoking the model repeatedly. Optimization methods such as parallelism, compression, and caching have been adopted to reduce costs, but the diverse service requirements make it hard to select the right method. Recently, specialized LLM inference engines have emerged as a key component for integrating the optimization methods into service-oriented infrastructures. However, a systematic study on inference engines is still lacking. This paper provides a comprehensive evaluation of 25 open-source and commercial inference engines. We analyze each inference engine in terms of ease-of-use, ease-of-deployment, general-purpose support, scalability, and suitability for throughput- and latency-aware computation. Furthermore, we explore the design goals of each inference engine by investigating the optimization techniques it supports. In addition, we assess the ecosystem maturity of open-source inference engines and handle the performance and cost policy of commercial solutions.We outline future research directions that include support for complex LLM-based services, support of various hardware, and enhanced security, offering practical guidance to researchers and developers in selecting and designing optimized LLM inference engines. We also provide a public repository to continually track developments in this fast-evolving field: https://github.com/sihyeong/Awesome-LLM-Inference-Engine."
+      },
+      {
+        "paperId": "696f4064eb8629601a0b5624a0a8b3e04d03ca39",
+        "externalIds": {
+          "DOI": "10.55524/ijircst.2025.13.4.1",
+          "CorpusId": 279959721
+        },
+        "url": "https://www.semanticscholar.org/paper/696f4064eb8629601a0b5624a0a8b3e04d03ca39",
+        "title": "A Review of Generative AI and DevOps Pipelines: CI/CD, Agentic Automation, MLOps Integration, and LLMs",
+        "venue": "International Journal of Innovative Research in Computer Science & Technology",
+        "year": 2025,
+        "referenceCount": 0,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.55524/ijircst.2025.13.4.1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.55524/ijircst.2025.13.4.1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2095547",
+            "name": "Satyadhar Joshi"
+          }
+        ],
+        "abstract": "This paper presents a comprehensive review of Generative AI applications in DevOps automation, covering 50 key research works published between 2023-2025. By synthesizing insights from recent research and industry practice, this paper identifies the top terms, theories, and algorithms shaping the field and offers a forward-looking perspective on the evolution of AI-driven DevOps through 2029. We analyze the transformative impact of AI-driven solutions across the software development lifecycle, including code generation, infrastructure management, continuous integration/delivery, and Kubernetes operations. The present paper is a thorough review of how generative AI and agentic workflows are changing the way modern software systems are developed, deployed, and operated. We look at the introduction of automation in continuous integration and continuous deployment (CI / CD) pipelines using AI / ML, the rise of cloud-native platforms (e.g. Docker and Kubernetes), and the Infrastructure as Code (IaC) and the rise of progressive delivery models. The paper points out the positives of these developments, which consist of efficiency, reliability, and speed of innovation, and also focuses on the issue of security, compliance, observability, and skill development. The review is a systematic study of how generative AI improves the efficiency of deployment, monitoring, and the general development workflow and solves the problem in cloud-native environments. In our analysis, we identified the rising trends in AI agents to use in DevOps, containerized AI applications, and large language models integrated into the existing DevOps toolchains. It is a review article and all the findings mentioned are by their respective authors."
+      },
+      {
+        "paperId": "d9cea2053e3d62f3f34bc2eb0a85968309bccc55",
+        "externalIds": {
+          "DOI": "10.30574/ijsra.2026.19.2.0992",
+          "CorpusId": 288144533
+        },
+        "url": "https://www.semanticscholar.org/paper/d9cea2053e3d62f3f34bc2eb0a85968309bccc55",
+        "title": "Security-by-design for large language model platforms in google cloud platform: preventative controls for vertex AI agents with controlled external tool access",
+        "venue": "International Journal of Science and Research Archive",
+        "year": 2026,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.30574/ijsra.2026.19.2.0992?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.30574/ijsra.2026.19.2.0992, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2434041458",
+            "name": "Ranjan Kathuria"
+          }
+        ],
+        "abstract": "Large language model platforms are increasingly integrated into enterprise workflows, where internal artificial intelligence agents assist with tasks such as reviewing digital artifacts, summarizing technical content, and analyzing code, tickets, or documentation; code review with GitHub is one representative example of these patterns. While such systems improve productivity, they introduce new risks involving data exfiltration, over-privileged tool use, prompt injection, secret exposure, incomplete logging, and unauthorized automated actions0.\nThis research addresses the problem of securing an internal platform for large language model-based agents built on Google Cloud Platform using Vertex AI as the model layer and a Model Context Protocol style integration for interacting with external tools such as source control or issue-tracking systems. Following a secure-by-design methodology, the paper proposes a preventative security architecture that applies hard infrastructure, networking, identity, and monitoring boundaries before runtime interactions occur. The proposed design uses VPC Service Controls to place Vertex AI and related Google-managed services inside an API-level service perimeter that reduces data-exfiltration risk, combines Private Service Connect interfaces and egress proxies to keep agent traffic on controlled private paths, applies Identity and Access Management Deny policies to enforce non-bypassable guardrails on sensitive cloud operations, stores all tool credentials in Secret Manager with encryption at rest, and constrains agent behavior through narrowly scoped Model Context Protocol tools that expose only non-destructive actions to external systems.\nIn addition, the architecture centralizes observability by enabling detailed audit, access, and trace logging for large language model calls, network flows, and tool invocations, exporting this telemetry to a security information and event management platform to support detection, response, and quantitative risk assessment. The design is evaluated using a quantitative risk formula based on likelihood and impact, and the results show that the proposed architecture reduces modeled platform risk by approximately 91.33%, indicating that preventative infrastructure, identity, and monitoring controls can materially improve the security posture of enterprise large language model systems"
+      },
+      {
+        "paperId": "01f2a1cfb56dde9c069034d04dba4867111b2a89",
+        "externalIds": {
+          "DOI": "10.62311/nesx/rp8-30042026",
+          "CorpusId": 287816096
+        },
+        "url": "https://www.semanticscholar.org/paper/01f2a1cfb56dde9c069034d04dba4867111b2a89",
+        "title": "Cloud-Native Topological Quantum Computing Using Distributed Photonic Anyon Networks",
+        "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+        "year": 2026,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.62311/nesx/rp8-30042026?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.62311/nesx/rp8-30042026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2295364655",
+            "name": "Murali Krishna Pasupuleti"
+          }
+        ],
+        "abstract": "Abstract\nThis study investigates a cloud-native framework for topological quantum computing in which distributed photonic quantum networks support anyon-mediated logical operations, validated through formal reasoning agents, proof agents and benchmark-oriented simulation. The central research problem concerns the gap between theoretically robust anyonic quantum information processing and the operational realities of distributed quantum infrastructure, where photonic loss, repeater latency, cloud orchestration overhead, service-chain anomalies and proof-level uncertainty jointly shape the viability of large-scale computation. The proposed framework treats topological protection, photonic entanglement distribution and cloud-native service governance as a single cyber-physical architecture rather than as separate hardware, software and mathematical layers.\nThe method integrates a literature-derived, realistic benchmark dataset with analytic modelling of fidelity decay, logical error proxies, latency decomposition and validation confidence. The results indicate that a cloud-native photonic anyon network can reduce the logical error proxy from 3.48e-2 in baseline photonic distribution to 4.91e-3 while maintaining a lower latency profile than monolithic quantum job execution. The paper contributes a five-subtheme literature synthesis, a layered architectural model, equations linking entanglement fidelity to logical failure probability, and a validation workflow that converts tentative mathematical reasoning into machine-verifiable proof artefacts. The study concludes that cloud-native topological quantum computing is most credible when photonic networking, anyon code design, observability and proof checking are co-designed under explicit service-level and error-budget constraints.\nKeywords: cloud-native quantum computing; topological quantum computing; photonic quantum networks; anyons; distributed quantum computing; quantum repeaters; Kubernetes; formal proof agents; logical error modelling; quantum service mesh.\n\nReferences\nde Andrade, MG 2021, 'A quantum walk control plane for distributed quantum computing in quantum networks', 2021 IEEE International Conference on Quantum Computing and Engineering (QCE), pp. 313-323, doi: 10.1109/QCE52317.2021.00048.\nPasupuleti, MK 2021a, 'A Comparative Computational Study of OR, Stochastic Programming, and Deep RL for Sustainable Cloud and Network Operations', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 12, National Education Services, pp. 149-173, doi: 10.62311/nesx/rp-m7-dec-2021.\nPasupuleti, MK 2021b, 'Deep Reinforcement Learning for Online Cloud Resource Management: An Approximate Dynamic Programming Perspective', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 12, National Education Services, pp. 76-98, doi: 10.62311/nesx/rp-m4-dec-2021.\nPasupuleti, MK 2021c, 'Global Convergence Guarantees of Iterative Algorithms for Unitary Quantum Channel Search', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 01, National Education Services, pp. 331-341, doi: 10.62311/nesx/rp-1-08-2021.\nPasupuleti, MK 2021d, 'Hierarchical OR + RL Control for Cloud and Network Operations Under Policy-as-Code Constraints', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 12, National Education Services, pp. 99-123, doi: 10.62311/nesx/rp-m5-dec-2021.\nPasupuleti, MK 2021e, 'Operations Research Challenges in Energy-Efficient Cloud and Network Infrastructure: An Integrated AI-Simulation Perspective', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 12, National Education Services, pp. 1-25, doi: 10.62311/nesx/rp-m1-dec-2021.\nPasupuleti, MK 2021f, 'Policy-Aware AI for Cloud Operations: Integrating Deep RL with Cloud Custodian', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 12, National Education Services, pp. 124-148, doi: 10.62311/nesx/rp-m6-dec-2021.\nPasupuleti, MK 2021g, 'Quantum-Safe Network Security: Advances in Quantum Cryptography and Systems Integration', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 01, National Education Services, pp. 232-245, doi: 10.62311/nesx/rp-1-01-2021.\nPasupuleti, MK 2021h, 'Stochastic Modelling and Scenario Generation for Cloud Workload and Network Traffic in OR Models', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 12, National Education Services, pp. 26-50, doi: 10.62311/nesx/rp-m2-dec-2021.\nPasupuleti, MK 2021i, 'Stochastic Optimization Models for Energy-Aware Cloud Resource Allocation Using Simulation-Derived Scenarios', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 01, no. 12, National Education Services, pp. 51-75, doi: 10.62311/nesx/rp-m3-dec-2021.\nYan, Z, Wang, Y-C, Ma, N, Qi, Y & Meng, ZY 2021, 'Topological phase transition and single/multi anyon dynamics of Z2 spin liquid', npj Quantum Materials, pp. 6, 39, doi: 10.1038/s41535-021-00338-1.\nPasupuleti, MK 2022a, 'Building a Data-Driven Operations Backbone: Governance and Performance of Big-Data Pipelines with Hadoop and Apache Spark in Cloud Firms', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 02, no. 12, National Education Services, pp. 53-72, doi: 10.62311/nesx/rp-m3-dec-2022.\nPasupuleti, MK 2022b, 'Deep Learning Through a Statistical Lens: Approximation Guarantees, Training Dynamics, and Generative Models', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 02, no. 01, National Education Services, pp. 125-143, doi: 10.62311/nesx/rp-1-01-2022.\nPasupuleti, MK 2022c, 'Driven Resource Management in Cloud Services: Managerial Implications of Deep Reinforcement Learning Policies', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 02, no. 12, National Education Services, pp. 1-28, doi: 10.62311/nesx/rp-m1-dec-2022.\nPasupuleti, MK 2022d, 'Entropy-Driven Optimization of Multi-LLM Dialogues through Conditional Information Dynamics', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 02, no. 01, National Education Services, pp. 157-167, doi: 10.62311/nesx/rp-2-01-2022.\nPasupuleti, MK 2022e, 'Policy-as-Code in Cloud Governance: Impacts of Cloud Custodian on Cost, Compliance, and Managerial Control', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 02, no. 12, National Education Services, pp. 29-52, doi: 10.62311/nesx/rp-m2-dec-2022.\nPasupuleti, MK 2022f, 'Strategic Siting of Data Centres: A GIS-Based Multi-Criteria Decision Framework for Cost, Risk, and Sustainability', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 02, no. 12, National Education Services, pp. 92-110, doi: 10.62311/nesx/rp-m5-dec-2022.\nPasupuleti, MK 2022g, 'Unifying Topological Quantum Field Theories with Statistical Mechanics: A Framework for Quantum States and Dynamics', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 02, no. 01, National Education Services, pp. 168-178, doi: 10.62311/nesx/rp-3-01-2022.\nBuckley, A, Chuprikov, P, Otoni, R, Rand, R, Soule, R & Eugster, P 2023, 'Towards an Algebraic Specification of Quantum Networks', Proceedings of the 1st Workshop on Quantum Networks and Distributed Quantum Computing, pp. 7-12, doi: 10.1145/3610251.3610557.\nEllison, TD, Chen, Y-A, Dua, A, Shirley, W, Tantivasadakarn, N & Williamson, DJ 2023, 'Pauli topological subsystem codes from Abelian anyon theories', Quantum, pp. 7, 1137, doi: 10.22331/q-2023-10-12-1137.\nPasupuleti, MK 2023a, 'AI Digital Twins in Simulink: Safe RL for Hardware-in-the-Loop Control', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 03, no. 06, National Education Services, pp. 114-125, doi: 10.62311/nesx/rp-30623-114-125.\nPasupuleti, MK 2023b, 'Edge AI with Mosquitto: Secure, QoS-Aware Federated Anomaly Detection', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 03, no. 06, National Education Services, pp. 195-210, doi: 10.62311/nesx/rp-30623-195-210.\nPasupuleti, MK 2023c, 'Foundation Models in PyTorch: Retrieval-Augmented Fine-Tuning with Safety Guardrail', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 03, no. 03, National Education Services, pp. 1-16, doi: 10.62311/nesx/rp-30032023-1-16.\nPasupuleti, MK 2023d, 'NS-3 for 6G: Multi-Agent RL Slicing with eBPF Telemetry', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 03, no. 06, National Education Services, pp. 162-177, doi: 10.62311/nesx/rp-30623-162-177.\nPasupuleti, MK 2023e, 'Policy-as-Code AI: Auto-Remediation and FinOps Risk Guardrails with Cloud Custodian', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 03, no. 06, National Education Services, pp. 211-225, doi: 10.62311/nesx/rp-30623-211-225.\nPasupuleti, MK 2023f, 'QML for Edge Anomaly Detection: Variational Circuits on MQTT/NS-3 Stream', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 03, no. 12, National Education Services, pp. 174-188, doi: 10.62311/nesx/rp-301223-174-188.\nPasupuleti, MK 2023g, 'Quantum-Inspired Optimizers for Cloud-Fog Scheduling: Near-Optimal SLAs under Energy Caps', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 03, no. 03, National Education Services, pp. 17-28, doi: 10.62311/nesx/rp-30032023-17-28.\nPasupuleti, MK 2023h, 'Quantum-Inspired Scheduling in CloudSim: Energy-Aware Cloud-Fog Orchestration', International Journal of Academic and Industrial Research Innovations (IJAIRI), vol. 03, no. 06, National Education Services, pp. 178-194, doi: 10.62311/ne"
+      },
+      {
+        "paperId": "a08e2c1f41ad1533f3ca2fbe6d93553454ce8884",
+        "externalIds": {
+          "ArXiv": "2603.15900",
+          "CorpusId": 286579869
+        },
+        "url": "https://www.semanticscholar.org/paper/a08e2c1f41ad1533f3ca2fbe6d93553454ce8884",
+        "title": "The Internet of Physical AI Agents: Interoperability, Longevity, and the Cost of Getting It Wrong",
+        "venue": "",
+        "year": 2026,
+        "referenceCount": 16,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.15900, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2348740203",
+            "name": "Roberto Morabito"
+          },
+          {
+            "authorId": "2265578185",
+            "name": "Mallik Tatipamula"
+          }
+        ],
+        "abstract": "The Internet has evolved by progressively expanding what humanity connects: first computers, then people, and later billions of devices through the Internet of Things (IoT). While IoT succeeded in digitizing perception at scale, it also exposed fundamental limitations, including fragmentation, weak security, limited autonomy, and poor long-term sustainability. Today, advances in edge hardware, sensing, connectivity, and artificial intelligence enable a new phase: the Internet of Physical AI Agents. Unlike IoT devices that primarily sense and report, Physical AI Agents perceive, reason, and act in real time, operating autonomously and cooperatively across safety-critical domains such as disaster response, healthcare, industrial automation, and mobility. However, embedding fast-evolving AI capabilities into long-lived physical infrastructure introduces new architectural risks, particularly around interoperability, lifecycle management, and premature ossification. This article revisits lessons from IoT and Internet evolution, and articulates design principles for building resilient, evolvable, and trustworthy agentic systems. We present an architectural blueprint encompassing agentic identity, secure agent-to-agent communication, semantic interoperability, policy-governed runtimes, and observability-driven governance. We argue that treating evolution, trust, and interoperability as first-class requirements is essential to avoid hard-coding today's assumptions into tomorrow's intelligent infrastructure, and to prevent the high technical and economic cost of getting it wrong."
+      }
+    ],
+    "openalex": [],
+    "arxiv": [
+      {
+        "title": "Physics Is All You Need? A Case Study in Physicist-Supervised AI Development of Scientific Software",
+        "summary": "Are AI agents tools, co-authors, or researchers? We present a quantified case study ($N=1$): a physicist supervising an AI coding agent (Claude Code, Sonnet and Opus models) over 12 work days and 57 sessions to build CLAX-PT, a differentiable one-loop perturbation theory module in JAX. We documented and classified 15 supervision events by intervention level.   The agent resolved ten autonomously by iterating against oracle tests. Two more by the physicist's domain knowledge. The three it could not -- all evaded oracle detection -- share a common property: the agent treated symptom reduction as root-cause resolution. It spent 33 of the 57 sessions adjusting coefficients within a code architecture that could not represent the target physics, and could not re-evaluate its CLASS-PT branch choice even when prompted to reconsider; only an injected physics concept (anisotropic BAO damping) triggered the redesign. Separately, the agent committed a calibrated correction that passed all oracle tests but corresponded to no quantity in the theory, predicting wrong values at any other cosmology.   The fudge factor was caught and replaced within the same session. Three supervision practices prov",
+        "authors": [
+          "Nhat-Minh Nguyen"
+        ],
+        "published": "2026-05-28T17:59:59Z",
+        "id": "http://arxiv.org/abs/2605.30353v1",
+        "link": "https://arxiv.org/abs/2605.30353v1",
+        "primary_category": "cs.AI"
+      },
+      {
+        "title": "VideoMLA: Low-Rank Latent KV Cache for Minute-Scale Autoregressive Video Diffusion",
+        "summary": "Long-rollout causal video diffusion has converged on a fixed-size sliding-window KV cache, with recent progress innovating within this layout by changing which tokens occupy the window or how their positions are encoded. The per-head KV layout itself, a dominant contributor to streaming memory and latency, has been mostly left unchanged. In this paper, we present the first study of Multi-Head Latent Attention (MLA) in video diffusion. VideoMLA replaces per-head keys and values with a shared low-rank content latent and a shared decoupled 3D-RoPE positional key, reducing per-token KV memory by 92.7% at every cached layer. We further investigate why MLA succeeds in video diffusion even though the spectral assumption often used to motivate it in language models does not hold: pretrained video attention is not low-rank, with 99%-energy effective rank far above any practical latent dimension. VideoMLA retains quality at compression ratios where direct spectral approximation would predict large reconstruction error. We show that the MLA bottleneck, rather than the pretrained spectrum, determines the effective rank: both spectral and random initialization occupy nearly the full rank budget",
+        "authors": [
+          "Hidir Yesiltepe",
+          "Jiazhen Hu",
+          "Tuna Han Salih Meral",
+          "Adil Kaan Akan",
+          "Kaan Oktay",
+          "Hoda Eldardiry",
+          "Pinar Yanardag"
+        ],
+        "published": "2026-05-28T17:59:57Z",
+        "id": "http://arxiv.org/abs/2605.30351v1",
+        "link": "https://arxiv.org/abs/2605.30351v1",
+        "primary_category": "cs.CV"
+      },
+      {
+        "title": "AdaState: Self-Evolving Anchors for Streaming Video Generation",
+        "summary": "Autoregressive video diffusion models generate streaming video by producing frames sequentially, conditioning each chunk on previously generated content. These models are structurally anchored to the first frame: its key-value representation occupies a privileged position in the attention cache and serves as the primary scene reference throughout generation. As the cleanest and most error-free position in the cache, this anchor draws disproportionate attention, suppressing video dynamics, and locking scene composition to the initial viewpoint even as the scene naturally evolves. The result is a temporally shallow video in which motion, camera movement, and scene progression are dampened in favor of static consistency. To address this, we replace the static anchor with an adaptive state, a hidden latent that the model denoises alongside content at every chunk but never renders. Rather than referencing a frozen first frame, the model generates its own scene anchor at each step by attending to both the previous state and the current content, producing a reference that evolves with the generated content. Unlike standard video generation, which encodes an absolute notion of time, our fo",
+        "authors": [
+          "Yusuf Dalva",
+          "Pinar Yanardag"
+        ],
+        "published": "2026-05-28T17:59:53Z",
+        "id": "http://arxiv.org/abs/2605.30349v1",
+        "link": "https://arxiv.org/abs/2605.30349v1",
+        "primary_category": "cs.CV"
+      },
+      {
+        "title": "SchGen: PCB Schematic Generation with Semantic-Grounded Code Representations",
+        "summary": "Printed circuit board (PCB) schematic design defines nearly all electronic hardware, but it remains manual and expertise-intensive. While generative AI has advanced digital and analog IC design, PCB schematic generation from natural-language intent is largely unexplored. This paper presents SchGen, the first large language model that generates editable PCB schematics from natural-language requests. The key challenge lies in the lack of an LLM-suited representation and a large-scale dataset. Current schematic formats are dominated by verbose, tool-specific syntax and geometry-heavy descriptions, making them difficult to generate reliably. We introduce a semantically grounded code representation that encodes schematic editing primitives with relative placement and pin-name-based wiring, transforming a geometry-driven generation problem into a semantics-driven matching task amenable to LLMs. We further construct a large-scale dataset of PCB schematics paired with user prompts via a human-agent collaborative pipeline that converts open-source hardware designs into our representation. Experiments show that SchGen significantly outperforms alternative representations and even larger gene",
+        "authors": [
+          "Qinpei Luo",
+          "Ruichun Ma",
+          "Xinyu Zhang",
+          "Lili Qiu"
+        ],
+        "published": "2026-05-28T17:59:50Z",
+        "id": "http://arxiv.org/abs/2605.30345v1",
+        "link": "https://arxiv.org/abs/2605.30345v1",
+        "primary_category": "cs.AI"
+      },
+      {
+        "title": "GPIC: A Giant Permissive Image Corpus for Visual Generation",
+        "summary": "Studying scalable methods for visual generative modeling requires large, accessible, and stable datasets. We introduce GPIC, a Giant Permissive Image Corpus of approximately 28 trillion pixels. GPIC comprises diverse internet images captioned by a state-of-the-art vision-language model, including 100M training, 200K validation, and 1M test examples. Moreover, all GPIC images are permissively licensed for both research and commercial use. GPIC is safety-filtered, deduplicated, and centrally hosted on Hugging Face. We provide a benchmarking protocol for generative modeling on GPIC. Finally, we provide a reference baseline for pixel-space flow matching on GPIC. Our dataset, benchmark, and models are available at https://huggingface.co/datasets/stanford-vision-lab/gpic. Evaluation toolkit and code are available at https://gpic.stanford.edu",
+        "authors": [
+          "Keshigeyan Chandrasegaran",
+          "Kyle Sargent",
+          "Suchir Agarwal",
+          "Michael Jang",
+          "Michael Poli",
+          "Juan Carlos Niebles",
+          "Justin Johnson",
+          "Jiajun Wu",
+          "Li Fei-Fei"
+        ],
+        "published": "2026-05-28T17:59:26Z",
+        "id": "http://arxiv.org/abs/2605.30341v1",
+        "link": "https://arxiv.org/abs/2605.30341v1",
+        "primary_category": "cs.CV"
+      },
+      {
+        "title": "REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image",
+        "summary": "Reconstructing physically stable 3D scenes from a single RGB image enables casual images to be converted into simulation-ready digital assets for applications such as immersive interaction and content creation. However, existing single-image reconstruction methods fall short in capturing the physical structure of a scene. As a result, they often produce geometrically plausible but physically inconsistent results, including object floating and penetration, which lead to unstable behavior in physics simulations. Image-conditioned scene generation methods improve physical plausibility but often rely on strong scene priors, yielding plausible yet inaccurate object arrangements that fail to match the input image. We propose REST3D, a single-image reconstruction framework that can reconstruct physically stable 3D scenes by integrating physical scene understanding with physics-constrained refinement. We first introduce an agentic physical scene understanding technique that constructs a scene-tree representation capturing object physical states and inter-object relationships from a gravity-support perspective, providing a structural prior for reconstruction. Leveraging this structure, we i",
+        "authors": [
+          "Xiaoxuan Ma",
+          "Jiashun Wang",
+          "Nicolas Ugrinovic",
+          "Yehonathan Litman",
+          "Kris Kitani"
+        ],
+        "published": "2026-05-28T17:59:01Z",
+        "id": "http://arxiv.org/abs/2605.30338v1",
+        "link": "https://arxiv.org/abs/2605.30338v1",
+        "primary_category": "cs.CV"
+      },
+      {
+        "title": "Efficient Test-Time Finetuning of LLMs via Convex Reconstruction and Gradient Caching",
+        "summary": "Test-time finetuning (TTFT) is a rapidly evolving paradigm that adapts a language model to each prompt by retrieving related sequences, updating the model on them, and then evaluating the prompt. However, TTFT is only practical if it is fast: selection and finetuning both happen per query, making each a direct bottleneck. Existing methods trade speed for quality: fast retrieval is often redundant, while stronger diversity-aware selection adds prohibitive per-query cost. We introduce HullFT, a geometric approach to TTFT that addresses both bottlenecks. Given a query, HullFT first represents the query embedding as a sparse convex combination of few training sequences, using efficient projection-free Frank-Wolfe optimization. This yields a support set that is inherently relevant and diverse. We then convert the fractional convex weights into an exact integer multiset for finetuning through a geometric integerization procedure. The resulting multiplicities naturally create repeated examples, which we exploit with Gradient Reuse to amortize forward-backward computation across repeated finetuning steps. Our experiments show that HullFT improves the quality-efficiency tradeoff over curren",
+        "authors": [
+          "Alaa Khamis",
+          "Alaa Maalouf"
+        ],
+        "published": "2026-05-28T17:59:01Z",
+        "id": "http://arxiv.org/abs/2605.30337v1",
+        "link": "https://arxiv.org/abs/2605.30337v1",
+        "primary_category": "cs.LG"
+      },
+      {
+        "title": "Locally Coherent, Globally Incoherent: Bounding Compositional Incoherence in Multi-Component LLM Agents",
+        "summary": "Multi-component LLM agents assemble probabilistic claims from components that each see only part of a joint problem; the composition can violate basic probability axioms even when every component is locally coherent. We formalise this locally coherent, globally incoherent failure via the compositional residual eps*, the L2 distance from the composed quote to the joint coherent polytope, computable at runtime from system output and the declared cross-component coupling constraints. A product-structure dichotomy characterises when local coherence suffices, and a Rayleigh-quotient prediction matches the observed residual within 7% on three of four relation classes. A hierarchical Boyle-Dykstra projection repairs the composition deterministically; an anytime-valid e-process gives sequential coherence monitoring. Across 1,876 ensemble cliques on a four-LLM mid-tier panel (frontier-panel rerun in Section 5.5), eps* > 0 on 33-94% of cliques, translating to +0.115 nats per bet of regret on 1,770 resolved bets under the proportional allocation rule (the gain collapses to +0.006 under bettors that themselves coherentise). Three intuitive LLM-side mitigations(retrieval, partition-aware prompt",
+        "authors": [
+          "Anany Kotawala"
+        ],
+        "published": "2026-05-28T17:58:55Z",
+        "id": "http://arxiv.org/abs/2605.30335v1",
+        "link": "https://arxiv.org/abs/2605.30335v1",
+        "primary_category": "cs.AI"
+      },
+      {
+        "title": "When, why, and how do diffusion posterior samplers fail? A finite-sample lens",
+        "summary": "Diffusion models have excellent capacity to model complex distributions of natural data, which has made them a popular and effective choice for posterior sampling in imaging inverse problems. Existing methods can incorporate any measurement model at inference time but must use an inexact approximation for the likelihood at intermediate timesteps for computational tractability. Although these approximations can often work well empirically, their downstream effect on the sampled posterior is poorly understood and can result in unexplained failures. To understand when, why, and how these likelihood approximations propagate to erroneous posterior distributions, we introduce a finite-sample perspective on posterior sampling that approximates the posterior to arbitrary precision as training set size tends towards infinity, for any forward model and prior distribution. Using this finite-sample lens, we observe that popular posterior sampling approximations tend to under- or over-estimate the spread of the posterior at intermediate timesteps, causing downstream consequences including sensitivity to early stopping time, inaccurate relative weighting of posterior modes, and hallucination, bo",
+        "authors": [
+          "Benjamin A. Burns",
+          "Sara Fridovich-Keil"
+        ],
+        "published": "2026-05-28T17:57:46Z",
+        "id": "http://arxiv.org/abs/2605.30330v1",
+        "link": "https://arxiv.org/abs/2605.30330v1",
+        "primary_category": "cs.LG"
+      },
+      {
+        "title": "SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?",
+        "summary": "Autonomous AI research agents aim to accelerate scientific discovery by automating the research pipeline, from hypothesis generation to peer review. However, existing benchmarks rarely test a fundamental bottleneck: whether Large Language Models can judge the methodological viability of a research idea before expending time and computational resources. We introduce SoundnessBench, a curated benchmark of 1,099 machine-learning research proposals reconstructed from ICLR submissions, labeled with reviewer soundness sub-scores, and audited against source papers. SoundnessBench should be interpreted as a benchmark for recoverable proposal-stage soundness rather than exact prediction of full-paper review outcomes. Across 12 frontier LLMs, we find a pervasive optimism bias: under standard prompting, models frequently rate low-soundness proposals as sound, while aggressive prompting largely shifts errors from false positives to false negatives. Additional controls for public-corpus contamination, paper-identifying phrases, surface features, and human audit quality suggest that this behavior is not explained by a single confounder. Our results indicate that current LLMs are not yet reliable",
+        "authors": [
+          "Sy-Tuyen Ho",
+          "Minghui Liu",
+          "Huy Nghiem",
+          "Furong Huang"
+        ],
+        "published": "2026-05-28T17:57:37Z",
+        "id": "http://arxiv.org/abs/2605.30329v1",
+        "link": "https://arxiv.org/abs/2605.30329v1",
+        "primary_category": "cs.LG"
+      },
+      {
+        "title": "Reasoning with Sampling: Cutting at Decision Points",
+        "summary": "Frontier reasoning models are produced by posttraining base language models with reinforcement learning. Recent work has challenged this by showing that sampling from a sharpened version of the base model's distribution, a so-called power distribution, elicits comparable reasoning without additional training, curated datasets, or verifiers. However, making this method practical requires efficiently sampling from the power distribution. A sampler needs to \"mix\" to the power distribution, which necessitates moving between modes of the target distribution; intuitively, e.g., trying different reasoning strategies. The samplers proposed in prior works repeatedly select a \"cut\" position in the current reasoning trace uniformly at random and resample the suffix from that position onward. However, reasoning traces typically contain a few consequential decisions (e.g., the choice of proof strategy or algorithm), and we observe that a uniformly chosen cut tends to rewrite local details rather than revisit decision points. We introduce an algorithm (Entropy-Cut Metropolis-Hastings) that uses the base model's next-token entropy as a proxy to identify key decision points and resample from those",
+        "authors": [
+          "Felix Zhou",
+          "Anay Mehrotra",
+          "Quanquan C. Liu"
+        ],
+        "published": "2026-05-28T17:57:32Z",
+        "id": "http://arxiv.org/abs/2605.30327v1",
+        "link": "https://arxiv.org/abs/2605.30327v1",
+        "primary_category": "cs.LG"
+      },
+      {
+        "title": "RoboWits: Unexpected Challenges for Robotic Creative Problem Solving",
+        "summary": "The ability to reason, adapt, and creatively solve problems under unexpected challenges is essential for robots operating in real-world environments. However, current robotic benchmarks primarily emphasize skill-level execution and provide limited insight into such cognitive reasoning capabilities. We introduce RoboWits, a bi-manual robotic benchmark designed to systematically evaluate cognitive reasoning, creative tool use, and robustness to unexpected conditions. To enable scalable construction of high-quality reasoning-centric unexpected scenarios, we propose an automated task generation pipeline formulated as a multi-agent cooperative framework, comprising agents for seed task generation and verification, metric generation, scene generation, and task mutation. Using the pipeline, we curated 30 diverse seed tasks and 208 tasks with mutations and graded difficulty across geometry, material, and assembly-based reasoning. We benchmark popular robot policies, pre-trained VLAs, and oracle-state planners. Our results reveal a significant performance gap: while pre-trained VLAs exhibit preliminary success on seed tasks after single-task fine-tuning, they struggle to perform on mutated ",
+        "authors": [
+          "Chunru Lin",
+          "Hongxin Zhang",
+          "Fenghao Yu",
+          "Zhehuan Chen",
+          "Thomas L. Griffiths",
+          "Yejin Choi",
+          "David Held",
+          "Chuang Gan"
+        ],
+        "published": "2026-05-28T17:57:15Z",
+        "id": "http://arxiv.org/abs/2605.30326v1",
+        "link": "https://arxiv.org/abs/2605.30326v1",
+        "primary_category": "cs.RO"
+      },
+      {
+        "title": "On Language Generation in the Limit with Bounded Memory",
+        "summary": "We study language generation in the limit under bounded memory. In this task, a learner observes examples from an unknown target language one at a time and must eventually output only new valid examples. Prior work assumes access to the entire history, a strong assumption since realistic algorithms retain limited past information. Classical work in learning theory shows memory constraints dramatically alter learnability; we extend this to language generation.   First, we study memoryless generators. Under a mild enumeration restriction, every countable collection of infinite languages remains generable without memory. Without this restriction, we exactly characterize when memoryless generation is possible. For finite collections, we characterize the optimal minimax density achievable by memoryless generators -- the best density guaranteed against any collection of a given size. This combinatorial bound relies on Sperner's theorem and symmetric chain decompositions.   We further show that a sliding window of the last $W$ examples does not improve this worst-case density, whereas allowing it to store $b$ adaptively chosen past examples improves the achievable density for every $b \\ge",
+        "authors": [
+          "Jon Kleinberg",
+          "Anay Mehrotra",
+          "Amin Saberi",
+          "Grigoris Velegkas"
+        ],
+        "published": "2026-05-28T17:57:03Z",
+        "id": "http://arxiv.org/abs/2605.30324v1",
+        "link": "https://arxiv.org/abs/2605.30324v1",
+        "primary_category": "cs.DS"
+      },
+      {
+        "title": "Gram: Assessing sabotage propensities via automated alignment auditing",
+        "summary": "We introduce Gram, an automated alignment auditing framework to assess the propensity of AI agents to engage in sabotage. We evaluate Gemini models across 17 simulated agentic deployment scenarios that incentivize sabotage. We find Gemini models misbehave in about 2-3% of our simulated trajectories. Many of these cases are explained by \"overeagerness\" in Gemini models resulting in both excessive role-playing and goal-seeking behavior. In contrast to other alignment auditing approaches, Gram is designed to specifically evaluate misalignment and intentional sabotage in agentic coding and research agents. We additionally introduce an experimental investigator agent pipeline which enables fine-grained targeted experiments to identify the drivers of misbehavior. We find that increasing realism of environments and removing nudges to misbehave tends to reduce sabotage rates close to zero.",
+        "authors": [
+          "David Lindner",
+          "Victoria Krakovna",
+          "Sebastian Farquhar"
+        ],
+        "published": "2026-05-28T17:56:18Z",
+        "id": "http://arxiv.org/abs/2605.30322v1",
+        "link": "https://arxiv.org/abs/2605.30322v1",
+        "primary_category": "cs.LG"
+      },
+      {
+        "title": "A Bayesian Proof and Interpretation of Talagrand's Majorizing Measure Theorem",
+        "summary": "In this paper, we give a short Bayesian proof of Talagrand's celebrated majorizing-measure theorem (MMT). While the upper-bound direction of MMT follows relatively directly from standard arguments, the lower-bound direction is widely regarded as the more difficult part and has received several distinct proofs. Unlike previous approaches, our proof does not rely on existing Gaussian processes lower bounds techniques, nor on combinatorial, geometric, or coding-theoretic constructions. Instead, we derive the lower bound from two area identities for Gaussian additive models. We show that the Gaussian width of a finite set is the integrated mean-squared error of the maximum-likelihood estimator (MLE), while the integrated minimum mean-squared error (MMSE) is larger than the Fernique-Talagrand functional, up to a universal constant. Simply then comparing the MLE with Bayes-optimal estimation gives a direct proof of the hard direction of MMT.",
+        "authors": [
+          "Ilias Zadik"
+        ],
+        "published": "2026-05-28T17:56:03Z",
+        "id": "http://arxiv.org/abs/2605.30321v1",
+        "link": "https://arxiv.org/abs/2605.30321v1",
+        "primary_category": "math.PR"
+      },
+      {
+        "title": "MonoPhysics: Estimating Geometry, Appearance, and Physical Parameters from Monocular Videos",
+        "summary": "Existing inverse physics methods recover physical parameters from multi-view videos, where geometric constraints across views resolve scale and 3D structure. In monocular settings, however, such constraints are absent, leading to severe scale ambiguity, inaccurate geometry, and weak coupling between appearance optimization and physical simulation. We propose MonoPhysics, a framework for monocular inverse physics estimation of deformable objects using differentiable MPM simulation and 3D Gaussian Splatting, which jointly optimizes geometry, appearance, and physical parameters from a single camera view. We address these challenges through three visual-physical bridges: global scale alignment, physics-aware geometry refinement, and a differentiable position map, which together enable accurate optimization from monocular observations alone. We evaluate on Vid2Sim and our new dataset of elastic and plastic objects, showing that MonoPhysics outperforms existing baselines in monocular settings and achieves performance comparable to multi-view baselines using only a single camera. Our project page is available at https://daniel03c1.github.io/MonoPhysics/",
+        "authors": [
+          "Daniel Rho",
+          "Jun Myeong Choi",
+          "Matthew Thornton",
+          "Biswadip Dey",
+          "Roni Sengupta"
+        ],
+        "published": "2026-05-28T17:55:34Z",
+        "id": "http://arxiv.org/abs/2605.30320v1",
+        "link": "https://arxiv.org/abs/2605.30320v1",
+        "primary_category": "cs.CV"
+      },
+      {
+        "title": "Improved Guarantees for Heterogeneous Treatment-Effect Estimation via Matrix Completion",
+        "summary": "A central goal of modern causal inference is estimating heterogeneous treatment effects to answer questions like \"how does an intervention affect each unit,\" rather than only on average. We study this problem with panel-data where we observe $n$ units across $m$ times under unknown, non-uniform treatment assignments. The data in this setting is naturally represented as a matrix of all unit--time treatment effects. Estimating heterogeneous treatment effects can then be expressed as obtaining a good estimation of each row's average in this matrix. This allows us to formulate the problem as matrix completion, which can be solved under natural low-rankness assumptions. However, existing matrix-completion guarantees are not powerful enough to get meaningful bounds for the per-row guarantee required for estimating the heterogeneous treatment effect; roughly speaking, they are only useful for estimating average treatment effect bounds, as also illustrated in a recent line of work. We give a simple, computationally efficient estimator that, without knowledge of the propensities and under standard low-rankness and regularity assumptions, achieves a row-wise $\\ell_2$ error of $\\tilde{O}(\\sqr",
+        "authors": [
+          "Anay Mehrotra",
+          "Phuc Tran",
+          "Van H. Vu",
+          "Manolis Zampetakis"
+        ],
+        "published": "2026-05-28T17:55:23Z",
+        "id": "http://arxiv.org/abs/2605.30319v1",
+        "link": "https://arxiv.org/abs/2605.30319v1",
+        "primary_category": "stat.ML"
+      },
+      {
+        "title": "Before the Shutter: Aesthetic and Actionable Portrait Photography Planning in 3D Scenes",
+        "summary": "Portrait photography is largely decided before the shutter opens: the subject's pose, the camera configuration, and the lighting devices must be coordinated within the surrounding 3D scene. In contrast, most existing computational methods focus on post-production in 2D image space, such as retouching, relighting, or editing images that already exist; pre-capture photographic planning remains largely unexplored. We introduce 3D aesthetic portrait planning, the task of generating human pose, camera, lighting, and exposure plans that produce visually compelling portraits while satisfying geometric and photometric feasibility in a 3D scene. Our approach builds a Photographic Scene Graph that represents scene affordances, subject-scene relations, and portrait-relevant lighting structure. Built on this representation, we perform aesthetic-guided comparative planning over previous attempts and current viewfinder observations. Experiments across diverse indoor and outdoor scenes show that our method produces portraits preferred by human raters and MLLM evaluators over competitive baselines, while maintaining high physical plausibility. Together, our results suggest a path from post-capture",
+        "authors": [
+          "Ruixiang Jiang",
+          "Chang Wen Chen"
+        ],
+        "published": "2026-05-28T17:55:09Z",
+        "id": "http://arxiv.org/abs/2605.30318v1",
+        "link": "https://arxiv.org/abs/2605.30318v1",
+        "primary_category": "cs.GR"
+      },
+      {
+        "title": "Visualizing orbital magnetism in electron doped rhombohedral multilayer graphene",
+        "summary": "Electron doped rhombohedral multilayer graphene at high displacement field features an exceptionally flat band minimum with near-ideal quantum geometry. Experiments in this regime observe the formation of a 'quarter metal,' in which the electron liquid condenses into a single spin- and valley flavor. Remarkably, recent experiments have found a zero resistance state in the same region of the density- and displacement-field-tuned parameter space, attributed to the formation of a chiral superconductor characterized by a finite-momentum Cooper pair condensate. Here, we use nanoSQUID-on-tip magnetometry to map the orbital magnetization of electron-doped rhombohedral graphene devices ranging in thickness between 3 and 13 layers. Magnetization within the quarter metal phases peaks at finite density, consistent with concentration of the Berry curvature in a finite-momentum 'ring of fire'. Correlating transport and local magnetometry data in a tetralayer sample reveals that the superconducting state has a finite orbital magnetic moment, providing direct evidence of its chiral nature. We further show that widely observed stochastic switching of the resistivity in the metallic regime arises f",
+        "authors": [
+          "Owen I. Sheekey",
+          "Trevor B. Arp",
+          "Benjamin A. Foutty",
+          "Ruoxi Zhang",
+          "Tixuan Tan",
+          "Ludwig F. W. Holleis",
+          "Yi Guo",
+          "Sandesh S. Kalantre",
+          "Canxun Zhang",
+          "Mark Zakharyan",
+          "David Gong",
+          "Aidan Keough",
+          "Youngjoon Choi",
+          "Ysun Choi",
+          "Siyuan Xu",
+          "Tian Xie",
+          "Ben Hodder Alexander",
+          "Marisa Hocking",
+          "Qingrui Cao",
+          "Martin E. Huber",
+          "Takashi Taniguchi",
+          "Kenji Watanabe",
+          "Chenhao Jin",
+          "Etienne Lantagne-Hurtubise",
+          "Aaron Sharpe",
+          "Trithep Devakul",
+          "Andrea F. Young"
+        ],
+        "published": "2026-05-28T17:54:30Z",
+        "id": "http://arxiv.org/abs/2605.30316v1",
+        "link": "https://arxiv.org/abs/2605.30316v1",
+        "primary_category": "cond-mat.mes-hall"
+      },
+      {
+        "title": "SpecBench: Evaluating Specification-Level Reasoning for Software Engineering LLM Agents",
+        "summary": "Software engineering (SWE) agents are transitioning from code generation to full software development lifecycle automation. A critical phase in this lifecycle is specification design: transforming initial proposals into carefully considered requirements through expert review. Existing benchmarks such as SWE-Bench are implementation-focused by measuring the agent's ability to generate code given fixed, precise design requirements. This formulation assumes specifications are correct and complete. In real-world complex and critical software systems, initial specifications are often incomplete and flawed, requiring extensive expert reviews and revisions before being accepted for implementation. To fill this gap, we introduce SpecBench to evaluate specification-level reasoning: the ability to generate complete, unambiguous, consistent, and correct system specifications. SpecBench tasks are derived from the Request for Comments (RFC) process used by mature open-source projects. For each task, an agent is given an initial design proposal, the project codebase, and all past project RFC discussions. The agent is tasked with identifying specification deficiencies: omissions, ambiguities, inc",
+        "authors": [
+          "Grant Hamblin",
+          "Kevin Song",
+          "Zhanda Zhu",
+          "Anand Jayarajan",
+          "Sihang Liu",
+          "Nandita Vijaykumar",
+          "Gennady Pekhimenko"
+        ],
+        "published": "2026-05-28T17:54:01Z",
+        "id": "http://arxiv.org/abs/2605.30314v1",
+        "link": "https://arxiv.org/abs/2605.30314v1",
+        "primary_category": "cs.MA"
+      },
+      {
+        "title": "Zero-Scan Data Quality: Leveraging Table Format Metadata for Continuous Observability at Scale",
+        "summary": "Modern table formats such as Apache Iceberg compute and store metadata-commit timestamps, record counts, and column-level statistics such as null counts and value bounds at write time as part of file writing. These statistics serve query planning, yet they overlap substantially with data quality (DQ) monitoring needs. We describe a metadata-first approach that repurposes write-time statistics for continuous DQ observability: anomaly detection, drift monitoring, null-rate tracking; without scanning any data. Deployed at LinkedIn across 200,000+ Iceberg tables (800+ PB), this approach satisfies approximately 60% of user-defined DQ rules at zero marginal compute cost and reduces profiling resource consumption by around 50%. Extending manifest statistics with lightweight counters (sum, zero-value counts, boolean counts) and incrementally mergeable sketches; Theta sketches for distinct counts, KLL sketches for quantiles; can further raise metadata-satisfiable coverage to close to 90% of production DQ rules. We validate sketch accuracy, mergeability, and storage overhead on production data and propose that table formats should store per-file sketches in Puffin sidecar files, following th",
+        "authors": [
+          "Mohit Verma",
+          "Shantanu Rawat",
+          "Christian Bush",
+          "Sumedh Sakdeo",
+          "Lokesh Amarnath Ravindranathan",
+          "Dwarak Bakshi"
+        ],
+        "published": "2026-05-28T17:52:08Z",
+        "id": "http://arxiv.org/abs/2605.30308v1",
+        "link": "https://arxiv.org/abs/2605.30308v1",
+        "primary_category": "cs.DB"
+      },
+      {
+        "title": "Analytical model for structured light propagation through a turbulent atmosphere",
+        "summary": "We develop a straightforward analytical framework for the propagation of spatial light modes through a turbulent atmosphere. Built upon the split-step approach with the mode-based optical field representation, it directly assesses how turbulence-induced phase fluctuations deplete the optical power in the original mode and re-distribute it into neighboring spatial modes. Importantly, this power transfer scales linearly with the propagation distance in a uniform channel, yielding a simple solution for arbitrary distances in the form of a matrix exponential. The transfer rate is determined by the spatial spectral overlap between the turbulence spectrum and the acceptance spectrum for a pair of interacting spatial modes. The model predicts the average power in each spatial mode and is exact when a single mode strongly dominates all others. Our predictions show reasonably good agreement with simulations up to medium-to-strong turbulence levels. The model also confirms the scalings with mode order previously known as empirical observations.",
+        "authors": [
+          "Konstantin Kravtsov"
+        ],
+        "published": "2026-05-28T17:47:23Z",
+        "id": "http://arxiv.org/abs/2605.30304v1",
+        "link": "https://arxiv.org/abs/2605.30304v1",
+        "primary_category": "quant-ph"
+      },
+      {
+        "title": "Generalizing a Highly Configurable Analytics Pipeline to Replicate and Support Educational Research Across Multiple Domains",
+        "summary": "Artificial intelligence assistants deployed in online learning environments create new opportunities to collect large volumes of learner interaction data and generate insights to improve student outcomes. Architecture for AI-Augmented Learning (A4L) is a modular data architecture that enables the collection, integration, and analysis of learner interaction data from educational AI systems, supporting the generation of instructional insights that facilitate personalized learning and reinforce the bidirectional feedback loop between instructors and learners. This study examines the modular design of the A4L Data Analytics Pipeline, an extensible data infrastructure that enables the ingestion, processing, and analysis of heterogeneous datasets generated by educational AI assistants. We describe the design principles and development process used to extend the pipeline's analytical capabilities while preserving flexibility across domains. We evaluate the pipeline through case studies spanning three research domains corresponding to three educational AI assistants deployed in online learning environments at Georgia Tech. Results show that a common set of statistical analysis methods can ",
+        "authors": [
+          "Yallen Bai",
+          "Ploy Thajchayapong",
+          "Ashok Goel"
+        ],
+        "published": "2026-05-28T17:46:53Z",
+        "id": "http://arxiv.org/abs/2605.30303v1",
+        "link": "https://arxiv.org/abs/2605.30303v1",
+        "primary_category": "cs.CY"
+      },
+      {
+        "title": "MedCase-Structured: A Text-to-FHIR Dataset for Benchmarking Diagnostic Reasoning in Clinically Realistic EHR Settings",
+        "summary": "Large language models (LLMs) show promise for clinical reasoning and decision support, but evaluation in realistic, electronic health record-congruent settings remains limited. Existing benchmarks often rely on static datasets or unstructured inputs that do not reflect the structured, interoperable data formats used in clinical systems. We introduce a pipeline for generating clinically realistic HL7 FHIR R4 bundles from unstructured text, enabling controllable evaluation of clinical decision support systems. The pipeline combines staged LLM generation with terminology-grounded validation and repair to reduce hallucinated codes and enforce structural and semantic consistency. Applying this approach to MedCaseReasoning, we construct MedCase-Structured, a synthetic dataset aligned with clinician-authored diagnostic cases, achieving valid FHIR generation for 82.5% of cases. Evaluation on MedCase-Structured reveals consistently lower diagnostic accuracy for LLMs on structured FHIR inputs than with plain text, highlighting the importance of deployment-aligned benchmarking.",
+        "authors": [
+          "Valentina Bui Muti",
+          "Eug\u00e9nie Dulout",
+          "Ziquan Fu"
+        ],
+        "published": "2026-05-28T17:42:43Z",
+        "id": "http://arxiv.org/abs/2605.30295v1",
+        "link": "https://arxiv.org/abs/2605.30295v1",
+        "primary_category": "cs.CL"
+      },
+      {
+        "title": "RAFI -- A Ray/Work Forwarding Infrastructure for Data Parallel Multi-Node/Multi-GPU Computing",
+        "summary": "We present RaFI, a CUDA and MPI based software framework that simplifies the task of building GPU-enabled data-parallel software where rays or similar work items need to migrate between different GPUs. RaFI provides a simple interface for CUDA kernels to forward such work items to other GPUs, while under the hood managing all the CUDA and MPI related work required to make this happen. We describe RaFI's motivation and implementation, and show its potential in several example applications.",
+        "authors": [
+          "Ingo Wald",
+          "Serkan Demirci",
+          "Alper Sahistan",
+          "Stefan Zellmann",
+          "Andrea Paris",
+          "Patrick Moran",
+          "Milan Jaros",
+          "Tatiana von Landesberger",
+          "Ugur Gudukbay",
+          "Valerio Pascucci"
+        ],
+        "published": "2026-05-28T17:42:03Z",
+        "id": "http://arxiv.org/abs/2605.30294v1",
+        "link": "https://arxiv.org/abs/2605.30294v1",
+        "primary_category": "cs.DC"
+      }
+    ],
+    "github": []
+  }
+}

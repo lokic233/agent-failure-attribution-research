@@ -1,0 +1,12 @@
+{
+  "role": "workload_auditor",
+  "cli": "gemini",
+  "raw_len": 12035,
+  "first_1k": "As a workload-reality auditor, my evaluation strictly relies on empirically observable behaviors in public datasets (e.g., SWE-bench trajectories, SWE-agent/OpenHands public logs). I refuse to hallucinate contention, multi-agent conflicts, or generic \"scale\" if the public traces show single agents running linear sequential loops. \n\nHere is the empirical assessment of your seeds.\n\n## SEED A\n**SEED_ID:** Agent-Aware CI Cache\n**VERDICT:** YELLOW\n**Justification:** Public SWE-agent logs confirm that agents repeatedly execute `make` or `pytest` after minor edits, causing massive wall-clock overhead. However, it is unclear if *agent-aware* eBPF provenance is actually required, or if standard build caching (like Bazel or ccache) would achieve the exact same hit rate if properly configured in the sandbox. We need empirical data showing how often agents make changes that standard CI dependency graphs fail to capture but dynamic eBPF captures.\n**KILL_RISK:** Standard build systems (Bazel, ccache",
+  "verdict_counts": {
+    "GREEN": 0,
+    "YELLOW": 0,
+    "RED": 0,
+    "DOWNGRADE": 0
+  }
+}
